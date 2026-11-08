@@ -1,0 +1,18 @@
+# macOS metadata
+.DS_Store
+__MACOSX/
+._*
+
+# Compiled C++ files
+*.o
+*.obj
+*.exe
+fielddrop-send
+fielddrop-recv
+
+# Temporary files
+*.tmp
+*.part
+
+# Editor files
+.vscode/
