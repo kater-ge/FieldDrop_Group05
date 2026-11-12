@@ -61,5 +61,3 @@ Full comparison: `evidence/packet_vectors.txt`
 **PASS — 51/51 GoogleTest executions successful.**
 
 The tested packet encoding, decoding, CRC-32 calculations, and structural validation rules behaved as expected.
-
-End-to-end UDP transfers, file integrity, and course-tool interoperability are tested separately by the group.
