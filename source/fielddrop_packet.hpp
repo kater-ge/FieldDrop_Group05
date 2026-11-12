@@ -3,6 +3,7 @@
 
 #include <cstddef>
 #include <cstdint>
+#include <vector>
 
 // Wire-format constants from the assignment. Multibyte values on the wire
 // use network byte order. Implement encoding and validation in your own files.
@@ -25,6 +26,22 @@ enum class PacketType : std::uint8_t {
     Fin = 4,
     FinAck = 5,
 };
+
+struct Packet {
+    PacketType type;
+    std::uint32_t session_id;
+    std::uint32_t sequence;
+    std::vector<std::uint8_t> payload;
+};
+
+std::vector<std::uint8_t> encodePacket(const Packet& packet);
+
+bool decodePacket(const std::uint8_t* data, std::size_t length,
+Packet& packet);
+
+std::uint32_t calculateCRC32(const std::uint8_t* data, std::size_t length);
+
+bool validatePacket(const Packet& packet);
 
 // TODO: Define a host-order packet representation and functions to:
 //  - serialize a packet to bytes;

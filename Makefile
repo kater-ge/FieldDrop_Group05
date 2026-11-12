@@ -6,11 +6,11 @@ LDLIBS ?= -lz
 
 all: fielddrop-send fielddrop-recv
 
-fielddrop-send: source/sender.cpp source/fielddrop_packet.hpp
-	$(CXX) $(CXXFLAGS) -o $@ source/sender.cpp $(LDLIBS)
+fielddrop-send: source/sender.cpp source/fielddrop_packet.cpp source/fielddrop_packet.hpp
+	$(CXX) $(CXXFLAGS) -o $@ source/sender.cpp source/fielddrop_packet.cpp $(LDLIBS)
 
-fielddrop-recv: source/receiver.cpp source/fielddrop_packet.hpp
-	$(CXX) $(CXXFLAGS) -o $@ source/receiver.cpp $(LDLIBS)
+fielddrop-recv: source/receiver.cpp source/fielddrop_packet.cpp source/fielddrop_packet.hpp
+	$(CXX) $(CXXFLAGS) -o $@ source/receiver.cpp source/fielddrop_packet.cpp $(LDLIBS)
 
 clean:
 	rm -f fielddrop-send fielddrop-recv
