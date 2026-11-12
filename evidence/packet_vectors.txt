@@ -1,11 +1,8 @@
 FIELDDROP — PACKET VECTOR VERIFICATION
 
-**Objective:** Verify that encodePacket() produces the exact packet bytes and CRC-32 values specified for the ABC file transfer.
-
-
 **Input:** File containing `ABC` (3 bytes), session ID `0x01020304`.
 
-## Published packet vectors
+packet vectors
 
 **1. HELLO (sequence 0)**
 
