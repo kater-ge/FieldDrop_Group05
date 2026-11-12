@@ -1,39 +1,17 @@
 
 #include "../source/fielddrop_packet.hpp"
 
+#include <gtest/gtest.h>
 #include <cstdint>
-#include <iomanip>
-#include <iostream>
 #include <string>
 #include <vector>
 
 using namespace fielddrop;
 
-int passed = 0;
-int failed = 0;
+namespace {
 
-// Report whether a test passed or failed.
-void check(const std::string& name, bool condition) {
-    if (condition) {
-        std::cout << "[PASS] " << name << '\n';
-        ++passed;
-    } else {
-        std::cout << "[FAIL] " << name << '\n';
-        ++failed;
-    }
-}
+constexpr std::uint32_t session = 0x01020304;
 
-// Print packet bytes in hexadecimal for debugging.
-void printHex(const std::vector<std::uint8_t>& bytes) {
-    for (std::uint8_t byte : bytes) {
-        std::cout << std::hex << std::uppercase
-                  << std::setw(2) << std::setfill('0')
-                  << static_cast<unsigned>(byte) << ' ';
-    }
-    std::cout << std::dec << '\n';
-}
-
-// Compare two Packet objects.
 bool samePacket(const Packet& a, const Packet& b) {
     return a.type == b.type &&
            a.session_id == b.session_id &&
@@ -41,48 +19,15 @@ bool samePacket(const Packet& a, const Packet& b) {
            a.payload == b.payload;
 }
 
-// Test encoding against an exact published packet vector,
-// then verify that decoding reconstructs the original Packet.
-void testVector(
-    const std::string& name,
-    const Packet& original,
-    const std::vector<std::uint8_t>& expected
-) {
-    auto encoded = encodePacket(original);
-
-    bool encodingCorrect = (encoded == expected);
-
-    check(name + " encoding", encodingCorrect);
-
-    if (!encodingCorrect) {
-        std::cout << "  Expected: ";
-        printHex(expected);
-        std::cout << "  Actual:   ";
-        printHex(encoded);
-    }
-
-    Packet decoded{};
-
-    bool decodingCorrect =
-        decodePacket(expected.data(), expected.size(), decoded) &&
-        samePacket(original, decoded);
-
-    check(name + " decoding", decodingCorrect);
-}
-
-// Recalculate and replace the CRC after modifying packet fields.
-// This lets us test structural validation independently of CRC.
+// Recalculate the CRC after changing packet fields.
+// This separates structural validation from CRC validation.
 void repairCRC(std::vector<std::uint8_t>& bytes) {
     if (bytes.size() < kHeaderBytes) {
         return;
     }
 
-    std::vector<std::uint8_t> crcData;
-
-    crcData.insert(
-        crcData.end(),
-        bytes.begin(),
-        bytes.begin() + 16
+    std::vector<std::uint8_t> crcData(
+        bytes.begin(), bytes.begin() + 16
     );
 
     crcData.insert(
@@ -100,366 +45,363 @@ void repairCRC(std::vector<std::uint8_t>& bytes) {
     bytes[19] = crc & 0xFF;
 }
 
-// Verify rejection and ensure an invalid datagram does not
-// modify the caller's existing output Packet.
-void testRejection(
-    const std::string& name,
-    const std::vector<std::uint8_t>& bytes
-) {
-    Packet output{
-        PacketType::Ack,
-        0x11223344,
-        77,
-        {}
-    };
+// Ensure an invalid datagram is rejected without
+// modifying the caller's Packet object.
+void expectRejected(const std::vector<std::uint8_t>& bytes) {
+    Packet output{PacketType::Ack, 0x11223344, 77, {}};
+    const Packet original = output;
 
-    Packet originalOutput = output;
+    EXPECT_FALSE(
+        decodePacket(bytes.data(), bytes.size(), output)
+    );
+    EXPECT_TRUE(samePacket(output, original));
+}
 
-    bool accepted =
-        decodePacket(bytes.data(), bytes.size(), output);
+struct PacketExample {
+    std::string name;
+    Packet packet;
+    std::vector<std::uint8_t> expected;
+};
 
-    check(
-        name,
-        !accepted && samePacket(output, originalOutput)
+const std::vector<PacketExample> examples = {
+    {
+        "Hello",
+        {PacketType::Hello, session, 0, {0, 0, 0, 3}},
+        {
+            0x46, 0x44, 0x01, 0x01,
+            0x01, 0x02, 0x03, 0x04,
+            0x00, 0x00, 0x00, 0x00,
+            0x00, 0x04, 0x00, 0x00,
+            0xA5, 0xEA, 0x20, 0xC2,
+            0x00, 0x00, 0x00, 0x03
+        }
+    },
+    {
+        "Data",
+        {PacketType::Data, session, 1, {'A', 'B', 'C'}},
+        {
+            0x46, 0x44, 0x01, 0x02,
+            0x01, 0x02, 0x03, 0x04,
+            0x00, 0x00, 0x00, 0x01,
+            0x00, 0x03, 0x00, 0x00,
+            0x4B, 0x5A, 0x87, 0x8C,
+            0x41, 0x42, 0x43
+        }
+    },
+    {
+        "Ack",
+        {PacketType::Ack, session, 1, {}},
+        {
+            0x46, 0x44, 0x01, 0x03,
+            0x01, 0x02, 0x03, 0x04,
+            0x00, 0x00, 0x00, 0x01,
+            0x00, 0x00, 0x00, 0x00,
+            0xB9, 0x64, 0x71, 0xFC
+        }
+    },
+    {
+        "Fin",
+        {PacketType::Fin, session, 2, {}},
+        {
+            0x46, 0x44, 0x01, 0x04,
+            0x01, 0x02, 0x03, 0x04,
+            0x00, 0x00, 0x00, 0x02,
+            0x00, 0x00, 0x00, 0x00,
+            0x83, 0xB7, 0x0D, 0x74
+        }
+    },
+    {
+        "FinAck",
+        {PacketType::FinAck, session, 2, {}},
+        {
+            0x46, 0x44, 0x01, 0x05,
+            0x01, 0x02, 0x03, 0x04,
+            0x00, 0x00, 0x00, 0x02,
+            0x00, 0x00, 0x00, 0x00,
+            0x5E, 0x21, 0xD4, 0xF1
+        }
+    }
+};
+
+std::vector<std::uint8_t> dataBytes() {
+    return examples[1].expected;
+}
+
+std::vector<std::uint8_t> helloBytes() {
+    return examples[0].expected;
+}
+
+std::vector<std::uint8_t> ackBytes() {
+    return examples[2].expected;
+}
+
+} // namespace
+
+// CRC-32
+
+TEST(CRC32Test, StandardVector) {
+    const char* text = "123456789";
+
+    EXPECT_EQ(
+        calculateCRC32(
+            reinterpret_cast<const std::uint8_t*>(text), 9
+        ),
+        0xCBF43926u
     );
 }
 
-int main() {
-    const std::uint32_t session = 0x01020304;
+// PUBLISHED PACKET VECTORS: 10 TESTS
 
-    std::cout << "\n=== CRC-32 TEST ===\n";
+class PublishedPacketTest
+    : public ::testing::TestWithParam<PacketExample> {};
 
-    const char* text = "123456789";
+TEST_P(PublishedPacketTest, Encoding) {
+    const auto& example = GetParam();
 
-    std::uint32_t crc = calculateCRC32(
-        reinterpret_cast<const std::uint8_t*>(text),
-        9
+    EXPECT_EQ(encodePacket(example.packet), example.expected);
+}
+
+TEST_P(PublishedPacketTest, Decoding) {
+    const auto& example = GetParam();
+
+    Packet decoded{};
+
+    ASSERT_TRUE(
+        decodePacket(
+            example.expected.data(),
+            example.expected.size(),
+            decoded
+        )
     );
 
-    check("Standard CRC-32 vector", crc == 0xCBF43926u);
+    EXPECT_TRUE(samePacket(example.packet, decoded));
+}
 
-    std::cout << "\n=== PUBLISHED PACKET VECTORS ===\n";
+INSTANTIATE_TEST_SUITE_P(
+    PublishedVectors,
+    PublishedPacketTest,
+    ::testing::ValuesIn(examples),
+    [](const ::testing::TestParamInfo<PacketExample>& info) {
+        return info.param.name;
+    }
+);
 
-    // HELLO: file size 3
-    Packet hello{
-        PacketType::Hello,
-        session,
-        0,
-        {0x00, 0x00, 0x00, 0x03}
-    };
+// PACKET SIZE AND ENCODING
 
-    const std::vector<std::uint8_t> helloExpected = {
-        0x46, 0x44, 0x01, 0x01,
-        0x01, 0x02, 0x03, 0x04,
-        0x00, 0x00, 0x00, 0x00,
-        0x00, 0x04, 0x00, 0x00,
-        0xA5, 0xEA, 0x20, 0xC2,
-        0x00, 0x00, 0x00, 0x03
-    };
-
-    testVector("HELLO", hello, helloExpected);
-
-    // DATA: sequence 1, payload ABC
-    Packet data{
-        PacketType::Data,
-        session,
-        1,
-        {'A', 'B', 'C'}
-    };
-
-    const std::vector<std::uint8_t> dataExpected = {
-        0x46, 0x44, 0x01, 0x02,
-        0x01, 0x02, 0x03, 0x04,
-        0x00, 0x00, 0x00, 0x01,
-        0x00, 0x03, 0x00, 0x00,
-        0x4B, 0x5A, 0x87, 0x8C,
-        0x41, 0x42, 0x43
-    };
-
-    testVector("DATA", data, dataExpected);
-
-    // ACK: sequence 1
-    Packet ack{
-        PacketType::Ack,
-        session,
-        1,
-        {}
-    };
-
-    const std::vector<std::uint8_t> ackExpected = {
-        0x46, 0x44, 0x01, 0x03,
-        0x01, 0x02, 0x03, 0x04,
-        0x00, 0x00, 0x00, 0x01,
-        0x00, 0x00, 0x00, 0x00,
-        0xB9, 0x64, 0x71, 0xFC
-    };
-
-    testVector("ACK", ack, ackExpected);
-
-    // FIN: sequence 2
-    Packet fin{
-        PacketType::Fin,
-        session,
-        2,
-        {}
-    };
-
-    const std::vector<std::uint8_t> finExpected = {
-        0x46, 0x44, 0x01, 0x04,
-        0x01, 0x02, 0x03, 0x04,
-        0x00, 0x00, 0x00, 0x02,
-        0x00, 0x00, 0x00, 0x00,
-        0x83, 0xB7, 0x0D, 0x74
-    };
-
-    testVector("FIN", fin, finExpected);
-
-    // FIN_ACK: sequence 2
-    Packet finAck{
-        PacketType::FinAck,
-        session,
-        2,
-        {}
-    };
-
-    const std::vector<std::uint8_t> finAckExpected = {
-        0x46, 0x44, 0x01, 0x05,
-        0x01, 0x02, 0x03, 0x04,
-        0x00, 0x00, 0x00, 0x02,
-        0x00, 0x00, 0x00, 0x00,
-        0x5E, 0x21, 0xD4, 0xF1
-    };
-
-    testVector("FIN_ACK", finAck, finAckExpected);
-
-    std::cout << "\n=== PACKET SIZE TESTS ===\n";
-
-    Packet maxData{
-        PacketType::Data,
-        session,
-        1,
+TEST(PacketSizeTest, Accepts512ByteData) {
+    Packet packet{
+        PacketType::Data, session, 1,
         std::vector<std::uint8_t>(512, 0xAB)
     };
 
-    auto maxEncoded = encodePacket(maxData);
+    EXPECT_EQ(encodePacket(packet).size(), 532u);
+}
 
-    check("512-byte DATA accepted",
-          maxEncoded.size() == 532);
+TEST(PacketSizeTest, MaximumPayloadRoundTrip) {
+    Packet original{
+        PacketType::Data, session, 1,
+        std::vector<std::uint8_t>(512, 0xAB)
+    };
 
-    Packet maxDecoded{};
+    auto bytes = encodePacket(original);
+    Packet decoded{};
 
-    check(
-        "512-byte DATA round trip",
-        decodePacket(maxEncoded.data(),
-                     maxEncoded.size(),
-                     maxDecoded) &&
-        samePacket(maxData, maxDecoded)
+    ASSERT_TRUE(
+        decodePacket(bytes.data(), bytes.size(), decoded)
     );
 
-    Packet oversizedData{
-        PacketType::Data,
-        session,
-        1,
+    EXPECT_TRUE(samePacket(original, decoded));
+}
+
+TEST(PacketValidationTest, Rejects513ByteData) {
+    Packet packet{
+        PacketType::Data, session, 1,
         std::vector<std::uint8_t>(513, 0xAB)
     };
 
-    check(
-        "513-byte DATA rejected by encoder",
-        encodePacket(oversizedData).empty()
-    );
+    EXPECT_TRUE(encodePacket(packet).empty());
+}
 
-    Packet emptyData{
-        PacketType::Data,
-        session,
-        1,
-        {}
-    };
+TEST(PacketValidationTest, RejectsEmptyData) {
+    Packet packet{PacketType::Data, session, 1, {}};
 
-    check(
-        "Empty DATA rejected by encoder",
-        encodePacket(emptyData).empty()
-    );
+    EXPECT_TRUE(encodePacket(packet).empty());
+}
 
-    Packet zeroSession{
-        PacketType::Data,
-        0,
-        1,
-        {'A'}
-    };
+TEST(PacketValidationTest, RejectsZeroSession) {
+    Packet packet{PacketType::Data, 0, 1, {'A'}};
 
-    check(
-        "Session ID zero rejected by encoder",
-        encodePacket(zeroSession).empty()
-    );
+    EXPECT_TRUE(encodePacket(packet).empty());
+}
 
-    Packet zeroSeqData{
-        PacketType::Data,
-        session,
-        0,
-        {'A'}
-    };
+TEST(PacketValidationTest, RejectsZeroDataSequence) {
+    Packet packet{PacketType::Data, session, 0, {'A'}};
 
-    check(
-        "DATA sequence zero rejected",
-        encodePacket(zeroSeqData).empty()
-    );
+    EXPECT_TRUE(encodePacket(packet).empty());
+}
 
-    std::cout << "\n=== MALFORMED DATAGRAM TESTS ===\n";
+// MALFORMED DATAGRAMS
 
-    testRejection("Empty datagram", {});
+TEST(MalformedPacketTest, EmptyDatagram) {
+    expectRejected({});
+}
 
-    // Reject a null pointer explicitly.
-    Packet nullOutput{};
-    check(
-        "Null data pointer",
-        !decodePacket(nullptr, 20, nullOutput)
-    );
+TEST(MalformedPacketTest, NullDataPointer) {
+    Packet output{PacketType::Ack, session, 7, {}};
+    Packet original = output;
 
-    auto truncatedHeader = dataExpected;
-    truncatedHeader.resize(19);
-    testRejection("Truncated header", truncatedHeader);
+    EXPECT_FALSE(decodePacket(nullptr, 20, output));
+    EXPECT_TRUE(samePacket(output, original));
+}
 
-    auto truncatedPayload = dataExpected;
-    truncatedPayload.pop_back();
-    testRejection("Truncated payload", truncatedPayload);
+TEST(MalformedPacketTest, TruncatedHeader) {
+    auto bytes = dataBytes();
+    bytes.resize(19);
+    expectRejected(bytes);
+}
 
-    auto extraByte = dataExpected;
-    extraByte.push_back(0x00);
-    testRejection("Extra trailing byte", extraByte);
+TEST(MalformedPacketTest, TruncatedPayload) {
+    auto bytes = dataBytes();
+    bytes.pop_back();
+    expectRejected(bytes);
+}
 
-    std::vector<std::uint8_t> oversizedDatagram(533, 0);
-    testRejection("533-byte datagram", oversizedDatagram);
+TEST(MalformedPacketTest, ExtraTrailingByte) {
+    auto bytes = dataBytes();
+    bytes.push_back(0);
+    expectRejected(bytes);
+}
 
-    // Wrong magic number
-    auto badMagic = dataExpected;
-    badMagic[0] = 0x00;
-    repairCRC(badMagic);
-    testRejection("Incorrect magic number", badMagic);
+TEST(MalformedPacketTest, OversizedDatagram) {
+    expectRejected(std::vector<std::uint8_t>(533, 0));
+}
 
-    // Wrong protocol version
-    auto badVersion = dataExpected;
-    badVersion[2] = 0x02;
-    repairCRC(badVersion);
-    testRejection("Incorrect version", badVersion);
+TEST(MalformedPacketTest, IncorrectMagic) {
+    auto bytes = dataBytes();
+    bytes[0] = 0;
+    repairCRC(bytes);
+    expectRejected(bytes);
+}
 
-    // Unsupported packet type
-    auto badType = dataExpected;
-    badType[3] = 0x09;
-    repairCRC(badType);
-    testRejection("Unknown packet type", badType);
+TEST(MalformedPacketTest, IncorrectVersion) {
+    auto bytes = dataBytes();
+    bytes[2] = 2;
+    repairCRC(bytes);
+    expectRejected(bytes);
+}
 
-    // Invalid session ID
-    auto badSession = dataExpected;
+TEST(MalformedPacketTest, UnknownPacketType) {
+    auto bytes = dataBytes();
+    bytes[3] = 9;
+    repairCRC(bytes);
+    expectRejected(bytes);
+}
+
+TEST(MalformedPacketTest, ZeroSessionID) {
+    auto bytes = dataBytes();
+
     for (int i = 4; i <= 7; ++i) {
-        badSession[i] = 0;
-    }
-    repairCRC(badSession);
-    testRejection("Zero session ID", badSession);
-
-    // Reserved bytes must be zero
-    auto badReserved = dataExpected;
-    badReserved[14] = 0x01;
-    repairCRC(badReserved);
-    testRejection("Nonzero reserved field", badReserved);
-
-    // Incorrect advertised payload length
-    auto badLength = dataExpected;
-    badLength[13] = 0x04;
-    repairCRC(badLength);
-    testRejection("Incorrect payload length", badLength);
-
-    // Corrupt the payload but preserve the old CRC
-    auto corruptedPayload = dataExpected;
-    corruptedPayload[20] ^= 0x01;
-    testRejection("Corrupted payload CRC", corruptedPayload);
-
-    // Corrupt the stored CRC
-    auto corruptedCRC = dataExpected;
-    corruptedCRC[19] ^= 0x01;
-    testRejection("Corrupted CRC field", corruptedCRC);
-
-    // HELLO must use sequence zero
-    auto badHelloSeq = helloExpected;
-    badHelloSeq[11] = 0x01;
-    repairCRC(badHelloSeq);
-    testRejection("HELLO with nonzero sequence", badHelloSeq);
-
-    // DATA cannot use sequence zero
-    auto badDataSeq = dataExpected;
-    badDataSeq[11] = 0x00;
-    repairCRC(badDataSeq);
-    testRejection("DATA with zero sequence", badDataSeq);
-
-    // ACK must have an empty payload.
-    // Reuse a DATA packet but change its type to ACK.
-    auto badAckPayload = dataExpected;
-    badAckPayload[3] = 0x03;
-    repairCRC(badAckPayload);
-    testRejection("ACK with payload", badAckPayload);
-
-    // DATA must contain at least one byte.
-    // Reuse ACK sequence 1 but change its type to DATA.
-    auto badEmptyData = ackExpected;
-    badEmptyData[3] = 0x02;
-    repairCRC(badEmptyData);
-    testRejection("DATA with zero-length payload", badEmptyData);
-
-    std::cout << "\n=== ADDITIONAL PROTOCOL EDGE CASES ===\n";
-
-    // A valid HELLO cannot advertise more than 262144 bytes.
-    auto tooLargeHello = helloExpected;
-    tooLargeHello[20] = 0x00;
-    tooLargeHello[21] = 0x04;
-    tooLargeHello[22] = 0x00;
-    tooLargeHello[23] = 0x01;
-    repairCRC(tooLargeHello);
-
-    testRejection(
-        "HELLO advertises 262145 bytes",
-        tooLargeHello
-    );
-
-    // FIN sequence starts at 1 for an empty transfer.
-    auto zeroFin = finExpected;
-    zeroFin[11] = 0x00;
-    repairCRC(zeroFin);
-    testRejection("FIN with sequence zero", zeroFin);
-
-    auto zeroFinAck = finAckExpected;
-    zeroFinAck[11] = 0x00;
-    repairCRC(zeroFinAck);
-    testRejection("FIN_ACK with sequence zero", zeroFinAck);
-
-    // ACK sequence zero is valid for HELLO.
-    Packet ackZero{
-        PacketType::Ack,
-        session,
-        0,
-        {}
-    };
-
-    auto encodedAckZero = encodePacket(ackZero);
-    Packet decodedAckZero{};
-
-    check(
-        "ACK zero round trip",
-        !encodedAckZero.empty() &&
-        decodePacket(encodedAckZero.data(),
-                     encodedAckZero.size(),
-                     decodedAckZero) &&
-        samePacket(ackZero, decodedAckZero)
-    );
-
-    std::cout << "\n=== TEST SUMMARY ===\n";
-    std::cout << "Passed: " << passed << '\n';
-    std::cout << "Failed: " << failed << '\n';
-    std::cout << "Total:  " << passed + failed << '\n';
-
-    if (failed == 0) {
-        std::cout << "\nALL PACKET TESTS PASSED!\n";
-        return 0;
+        bytes[i] = 0;
     }
 
-    std::cout << "\nSOME PACKET TESTS FAILED.\n";
-    return 1;
+    repairCRC(bytes);
+    expectRejected(bytes);
+}
+
+TEST(MalformedPacketTest, NonzeroReservedField) {
+    auto bytes = dataBytes();
+    bytes[14] = 1;
+    repairCRC(bytes);
+    expectRejected(bytes);
+}
+
+TEST(MalformedPacketTest, IncorrectPayloadLength) {
+    auto bytes = dataBytes();
+    bytes[13] = 4;
+    repairCRC(bytes);
+    expectRejected(bytes);
+}
+
+TEST(MalformedPacketTest, CorruptedPayloadCRC) {
+    auto bytes = dataBytes();
+    bytes[20] ^= 0x01;
+    expectRejected(bytes);
+}
+
+TEST(MalformedPacketTest, CorruptedStoredCRC) {
+    auto bytes = dataBytes();
+    bytes[19] ^= 0x01;
+    expectRejected(bytes);
+}
+
+TEST(MalformedPacketTest, HelloNonzeroSequence) {
+    auto bytes = helloBytes();
+    bytes[11] = 1;
+    repairCRC(bytes);
+    expectRejected(bytes);
+}
+
+TEST(MalformedPacketTest, DataZeroSequence) {
+    auto bytes = dataBytes();
+    bytes[11] = 0;
+    repairCRC(bytes);
+    expectRejected(bytes);
+}
+
+TEST(MalformedPacketTest, AckWithPayload) {
+    auto bytes = dataBytes();
+    bytes[3] = 3;
+    repairCRC(bytes);
+    expectRejected(bytes);
+}
+
+TEST(MalformedPacketTest, DataWithoutPayload) {
+    auto bytes = ackBytes();
+    bytes[3] = 2;
+    repairCRC(bytes);
+    expectRejected(bytes);
+}
+
+// ADDITIONAL PROTOCOL EDGE CASES
+
+TEST(PacketEdgeCaseTest, RejectsOversizedHelloFile) {
+    auto bytes = helloBytes();
+
+    // Advertised size = 262145
+    bytes[20] = 0x00;
+    bytes[21] = 0x04;
+    bytes[22] = 0x00;
+    bytes[23] = 0x01;
+
+    repairCRC(bytes);
+    expectRejected(bytes);
+}
+
+TEST(PacketEdgeCaseTest, RejectsFinSequenceZero) {
+    auto bytes = examples[3].expected;
+    bytes[11] = 0;
+    repairCRC(bytes);
+    expectRejected(bytes);
+}
+
+TEST(PacketEdgeCaseTest, RejectsFinAckSequenceZero) {
+    auto bytes = examples[4].expected;
+    bytes[11] = 0;
+    repairCRC(bytes);
+    expectRejected(bytes);
+}
+
+TEST(PacketEdgeCaseTest, AckZeroRoundTrip) {
+    Packet original{PacketType::Ack, session, 0, {}};
+
+    auto bytes = encodePacket(original);
+    ASSERT_FALSE(bytes.empty());
+
+    Packet decoded{};
+
+    ASSERT_TRUE(
+        decodePacket(bytes.data(), bytes.size(), decoded)
+    );
+
+    EXPECT_TRUE(samePacket(original, decoded));
 }
