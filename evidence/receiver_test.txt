@@ -22,3 +22,17 @@ b5d4045c3f466fa91fe2cc6abe79232a1a57cdf104f7a26e716e0a1e2789df78
 Results: 3/3 bytes transferred successfully.
 
 Conclusion: PASS — No differences detected.
+
+Test: Empty file transfer (Case 1)
+
+Input: empty.bin (0 bytes)
+Output: received.bin (0 bytes)
+
+HELLO / ACK: PASS
+FIN / FIN_ACK: PASS
+
+Sender exit: 0
+Receiver exit: 0
+Byte comparison: MATCH
+
+Result: PASS — Empty file transferred successfully.
