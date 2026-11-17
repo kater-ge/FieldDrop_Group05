@@ -36,3 +36,24 @@ Receiver exit: 0
 Byte comparison: MATCH
 
 Result: PASS — Empty file transferred successfully.
+
+Test: Binary file transfer (Case 3)
+
+Input: binary.bin (256 bytes)
+Output: received.bin (256 bytes)
+
+HELLO / ACK: PASS
+DATA / ACK: PASS
+FIN / FIN_ACK: PASS
+
+Sender exit: 0
+Receiver exit: 0
+Byte comparison: MATCH
+
+SHA-256 input.bin:
+40aff2e9d2d8922e47afd4648e6967497158785fbd1da870e7110266bf944880
+
+SHA-256 received.bin:
+40aff2e9d2d8922e47afd4648e6967497158785fbd1da870e7110266bf944880
+
+Result: PASS — All 256 bytes matched.
