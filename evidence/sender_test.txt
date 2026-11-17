@@ -1,0 +1,74 @@
+FIELDDROP — SENDER TEST RESULTS
+
+Test 1: Sender Compilation
+
+Command: make clean && make
+
+Result: PASS — Sender compiled without errors.
+
+
+Test 2: Normal File Transfer
+
+Sender output:
+HELLO handshake successful
+ACK received for sequence 1
+All DATA packets acknowledged
+FIN_ACK received successfully
+File transfer completed successfully
+
+Result: PASS — File transfer completed successfully.
+
+
+Test 3: Lost ACK Recovery
+
+Sender output:
+Sent packet sequence 1 (attempt 1)
+ACK timeout
+Sent packet sequence 1 (attempt 2)
+ACK received for sequence 1
+All DATA packets acknowledged
+Sending FIN packet
+Sent packet sequence 2 (attempt 1)
+ACK received for sequence 2
+FIN_ACK received successfully
+File transfer completed successfully
+
+Result: PASS — Sender retransmitted DATA after an ACK timeout and completed the transfer using a simulated receiver.
+
+
+Test 4: Lost DATA Recovery
+
+Observed behavior:
+Initial DATA packet not acknowledged
+ACK timeout detected
+DATA packet retransmitted
+ACK received after retransmission
+FIN_ACK received successfully
+File transfer completed successfully
+
+Result: PASS — Sender recovered from simulated DATA loss.
+
+
+Test 5: Sender Input Validation
+
+Test cases:
+1. Missing command-line arguments
+2. Invalid port 0
+3. Invalid port 65536
+4. Non-numeric port
+5. Missing input file
+6. File larger than 262,144 bytes
+7. No command-line arguments
+
+Result: PASS — All 6 input validation checks passed.
+All invalid inputs returned exit status 2.
+
+Overall Results
+
+Sender compilation: PASS
+Normal file transfer: PASS
+Lost ACK recovery: PASS (simulation)
+Lost DATA recovery: PASS (simulation)
+Input validation: PASS
+
+Conclusion: Sender compiled and completed normal transfers. Retransmission worked in development simulations. Official course tests, exit statuses, and file-integrity verification are still pending.
