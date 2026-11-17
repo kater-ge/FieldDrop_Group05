@@ -1,0 +1,24 @@
+FIELDDROP — RECEIVER TEST RESULTS
+
+Test: ABC file transfer (3 bytes)
+
+Sender output:
+HELLO handshake successful
+ACK received for sequence 1
+All DATA packets acknowledged
+FIN_ACK received successfully
+File transfer completed successfully
+
+Sender exit: 0
+Receiver exit: 0
+Byte comparison: MATCH
+
+SHA-256 input.bin:
+b5d4045c3f466fa91fe2cc6abe79232a1a57cdf104f7a26e716e0a1e2789df78
+
+SHA-256 received.bin:
+b5d4045c3f466fa91fe2cc6abe79232a1a57cdf104f7a26e716e0a1e2789df78
+
+Results: 3/3 bytes transferred successfully.
+
+Conclusion: PASS — No differences detected.
