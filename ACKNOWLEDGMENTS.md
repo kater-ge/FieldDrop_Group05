@@ -27,7 +27,7 @@ The instructor-provided reference peers, fault relay, packet injector, and Katha
 
 - C++17 and the C++ standard library
 - POSIX sockets — UDP communication.
-- zlib — CRC-32 calculation.
+- zlib
 - GoogleTest — packet and CRC-32 unit testing.
 - GNU Make and g++ — compilation and build management.
 - Git and GitHub — version control and collaboration.
