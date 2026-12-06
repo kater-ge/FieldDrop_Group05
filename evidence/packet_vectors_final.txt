@@ -1,0 +1,51 @@
+=== HELLO ===
+Actual encoded bytes:
+46 44 01 01 01 02 03 04 00 00 00 00 00 04 00 00
+A5 EA 20 C2 00 00 00 03
+Expected published bytes:
+46 44 01 01 01 02 03 04 00 00 00 00 00 04 00 00
+A5 EA 20 C2 00 00 00 03
+Exact byte match: PASS
+Decode round trip: PASS
+
+=== DATA ===
+Actual encoded bytes:
+46 44 01 02 01 02 03 04 00 00 00 01 00 03 00 00
+4B 5A 87 8C 41 42 43
+Expected published bytes:
+46 44 01 02 01 02 03 04 00 00 00 01 00 03 00 00
+4B 5A 87 8C 41 42 43
+Exact byte match: PASS
+Decode round trip: PASS
+
+=== ACK ===
+Actual encoded bytes:
+46 44 01 03 01 02 03 04 00 00 00 01 00 00 00 00
+B9 64 71 FC
+Expected published bytes:
+46 44 01 03 01 02 03 04 00 00 00 01 00 00 00 00
+B9 64 71 FC
+Exact byte match: PASS
+Decode round trip: PASS
+
+=== FIN ===
+Actual encoded bytes:
+46 44 01 04 01 02 03 04 00 00 00 02 00 00 00 00
+83 B7 0D 74
+Expected published bytes:
+46 44 01 04 01 02 03 04 00 00 00 02 00 00 00 00
+83 B7 0D 74
+Exact byte match: PASS
+Decode round trip: PASS
+
+=== FIN_ACK ===
+Actual encoded bytes:
+46 44 01 05 01 02 03 04 00 00 00 02 00 00 00 00
+5E 21 D4 F1
+Expected published bytes:
+46 44 01 05 01 02 03 04 00 00 00 02 00 00 00 00
+5E 21 D4 F1
+Exact byte match: PASS
+Decode round trip: PASS
+
+SUMMARY: 5/5 vectors passed

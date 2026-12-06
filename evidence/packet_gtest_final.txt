@@ -1,0 +1,102 @@
+Running main() from ./googletest/src/gtest_main.cc
+[==========] Running 39 tests from 6 test suites.
+[----------] Global test environment set-up.
+[----------] 1 test from CRC32Test
+[ RUN      ] CRC32Test.StandardVector
+[       OK ] CRC32Test.StandardVector (0 ms)
+[----------] 1 test from CRC32Test (0 ms total)
+
+[----------] 2 tests from PacketSizeTest
+[ RUN      ] PacketSizeTest.Accepts512ByteData
+[       OK ] PacketSizeTest.Accepts512ByteData (0 ms)
+[ RUN      ] PacketSizeTest.MaximumPayloadRoundTrip
+[       OK ] PacketSizeTest.MaximumPayloadRoundTrip (0 ms)
+[----------] 2 tests from PacketSizeTest (1 ms total)
+
+[----------] 4 tests from PacketValidationTest
+[ RUN      ] PacketValidationTest.Rejects513ByteData
+[       OK ] PacketValidationTest.Rejects513ByteData (0 ms)
+[ RUN      ] PacketValidationTest.RejectsEmptyData
+[       OK ] PacketValidationTest.RejectsEmptyData (0 ms)
+[ RUN      ] PacketValidationTest.RejectsZeroSession
+[       OK ] PacketValidationTest.RejectsZeroSession (0 ms)
+[ RUN      ] PacketValidationTest.RejectsZeroDataSequence
+[       OK ] PacketValidationTest.RejectsZeroDataSequence (0 ms)
+[----------] 4 tests from PacketValidationTest (2 ms total)
+
+[----------] 18 tests from MalformedPacketTest
+[ RUN      ] MalformedPacketTest.EmptyDatagram
+[       OK ] MalformedPacketTest.EmptyDatagram (0 ms)
+[ RUN      ] MalformedPacketTest.NullDataPointer
+[       OK ] MalformedPacketTest.NullDataPointer (0 ms)
+[ RUN      ] MalformedPacketTest.TruncatedHeader
+[       OK ] MalformedPacketTest.TruncatedHeader (0 ms)
+[ RUN      ] MalformedPacketTest.TruncatedPayload
+[       OK ] MalformedPacketTest.TruncatedPayload (0 ms)
+[ RUN      ] MalformedPacketTest.ExtraTrailingByte
+[       OK ] MalformedPacketTest.ExtraTrailingByte (0 ms)
+[ RUN      ] MalformedPacketTest.OversizedDatagram
+[       OK ] MalformedPacketTest.OversizedDatagram (0 ms)
+[ RUN      ] MalformedPacketTest.IncorrectMagic
+[       OK ] MalformedPacketTest.IncorrectMagic (0 ms)
+[ RUN      ] MalformedPacketTest.IncorrectVersion
+[       OK ] MalformedPacketTest.IncorrectVersion (0 ms)
+[ RUN      ] MalformedPacketTest.UnknownPacketType
+[       OK ] MalformedPacketTest.UnknownPacketType (0 ms)
+[ RUN      ] MalformedPacketTest.ZeroSessionID
+[       OK ] MalformedPacketTest.ZeroSessionID (0 ms)
+[ RUN      ] MalformedPacketTest.NonzeroReservedField
+[       OK ] MalformedPacketTest.NonzeroReservedField (0 ms)
+[ RUN      ] MalformedPacketTest.IncorrectPayloadLength
+[       OK ] MalformedPacketTest.IncorrectPayloadLength (0 ms)
+[ RUN      ] MalformedPacketTest.CorruptedPayloadCRC
+[       OK ] MalformedPacketTest.CorruptedPayloadCRC (0 ms)
+[ RUN      ] MalformedPacketTest.CorruptedStoredCRC
+[       OK ] MalformedPacketTest.CorruptedStoredCRC (0 ms)
+[ RUN      ] MalformedPacketTest.HelloNonzeroSequence
+[       OK ] MalformedPacketTest.HelloNonzeroSequence (0 ms)
+[ RUN      ] MalformedPacketTest.DataZeroSequence
+[       OK ] MalformedPacketTest.DataZeroSequence (0 ms)
+[ RUN      ] MalformedPacketTest.AckWithPayload
+[       OK ] MalformedPacketTest.AckWithPayload (0 ms)
+[ RUN      ] MalformedPacketTest.DataWithoutPayload
+[       OK ] MalformedPacketTest.DataWithoutPayload (0 ms)
+[----------] 18 tests from MalformedPacketTest (9 ms total)
+
+[----------] 4 tests from PacketEdgeCaseTest
+[ RUN      ] PacketEdgeCaseTest.RejectsOversizedHelloFile
+[       OK ] PacketEdgeCaseTest.RejectsOversizedHelloFile (0 ms)
+[ RUN      ] PacketEdgeCaseTest.RejectsFinSequenceZero
+[       OK ] PacketEdgeCaseTest.RejectsFinSequenceZero (0 ms)
+[ RUN      ] PacketEdgeCaseTest.RejectsFinAckSequenceZero
+[       OK ] PacketEdgeCaseTest.RejectsFinAckSequenceZero (0 ms)
+[ RUN      ] PacketEdgeCaseTest.AckZeroRoundTrip
+[       OK ] PacketEdgeCaseTest.AckZeroRoundTrip (0 ms)
+[----------] 4 tests from PacketEdgeCaseTest (2 ms total)
+
+[----------] 10 tests from PublishedVectors/PublishedPacketTest
+[ RUN      ] PublishedVectors/PublishedPacketTest.Encoding/Hello
+[       OK ] PublishedVectors/PublishedPacketTest.Encoding/Hello (0 ms)
+[ RUN      ] PublishedVectors/PublishedPacketTest.Encoding/Data
+[       OK ] PublishedVectors/PublishedPacketTest.Encoding/Data (0 ms)
+[ RUN      ] PublishedVectors/PublishedPacketTest.Encoding/Ack
+[       OK ] PublishedVectors/PublishedPacketTest.Encoding/Ack (0 ms)
+[ RUN      ] PublishedVectors/PublishedPacketTest.Encoding/Fin
+[       OK ] PublishedVectors/PublishedPacketTest.Encoding/Fin (0 ms)
+[ RUN      ] PublishedVectors/PublishedPacketTest.Encoding/FinAck
+[       OK ] PublishedVectors/PublishedPacketTest.Encoding/FinAck (0 ms)
+[ RUN      ] PublishedVectors/PublishedPacketTest.Decoding/Hello
+[       OK ] PublishedVectors/PublishedPacketTest.Decoding/Hello (0 ms)
+[ RUN      ] PublishedVectors/PublishedPacketTest.Decoding/Data
+[       OK ] PublishedVectors/PublishedPacketTest.Decoding/Data (0 ms)
+[ RUN      ] PublishedVectors/PublishedPacketTest.Decoding/Ack
+[       OK ] PublishedVectors/PublishedPacketTest.Decoding/Ack (0 ms)
+[ RUN      ] PublishedVectors/PublishedPacketTest.Decoding/Fin
+[       OK ] PublishedVectors/PublishedPacketTest.Decoding/Fin (0 ms)
+[ RUN      ] PublishedVectors/PublishedPacketTest.Decoding/FinAck
+[       OK ] PublishedVectors/PublishedPacketTest.Decoding/FinAck (0 ms)
+[----------] 10 tests from PublishedVectors/PublishedPacketTest (5 ms total)
+
+[----------] Global test environment tear-down
+[==========] 39 tests from 6 test suites ran. (26 ms total)
+[  PASSED  ] 39 tests.
