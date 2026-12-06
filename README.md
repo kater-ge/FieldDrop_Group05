@@ -132,7 +132,7 @@ The maximum DATA payload is 512 bytes.
 
 ### CRC-32
 
-FieldDrop uses CRC-32 to detect packet corruption.
+FieldDrop uses CRC-32 to detect packet corruption. The implementation uses the reflected polynomial 0xEDB88320, an initial value of 0xFFFFFFFF, and a final XOR with 0xFFFFFFFF. CRC-32 is calculated directly in source/fielddrop_packet.cpp rather than by calling the zlib CRC function.
 
 Packet encoding computes the checksum over the specified header fields and payload. Packet decoding validates the received checksum before accepting a packet.
 
