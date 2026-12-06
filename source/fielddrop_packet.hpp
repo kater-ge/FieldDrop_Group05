@@ -43,12 +43,6 @@ std::uint32_t calculateCRC32(const std::uint8_t* data, std::size_t length);
 
 bool validatePacket(const Packet& packet);
 
-// TODO: Define a host-order packet representation and functions to:
-//  - serialize a packet to bytes;
-//  - parse a complete UDP datagram;
-//  - validate type-specific fields, size, session ID, and CRC-32.
-// Do not send a C++ struct directly: padding and host byte order are not
-// the specified wire format.
 
 } // namespace fielddrop
 
