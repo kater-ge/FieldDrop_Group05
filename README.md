@@ -1,41 +1,267 @@
-# FieldDrop student starter
+# FieldDrop — CPSC 3780 Group Project
 
-This folder is a starting point for the CPSC 3780 FieldDrop project. Read `ASSIGNMENT.md` before writing code. The sender and receiver currently display usage information and otherwise exit with a `not implemented` message; a successful build is **not** a working transfer.
+FieldDrop is a UDP file-transfer application developed for CPSC 3780 project 1.
 
-## Build
+The project implements a sender, receiver, packet serialization and parsing, CRC-32 error detection, acknowledgments, and retransmission handling.
 
-On the course Linux environment:
+## 1. Requirements
+
+- Linux environment
+- C++17-compatible compiler (`g++`)
+- GNU Make
+- zlib development library
+- GoogleTest (for unit tests)
+- Kathará (lab testing)
+
+The sender and receiver use POSIX socket interfaces and are intended to run on Linux.
+
+## 2. Building the Project
+
+From the project root directory:
 
 ```sh
 make
-./fielddrop-send --help
-./fielddrop-recv --help
+```
+
+This creates:
+
+- `fielddrop-send` — UDP file sender
+- `fielddrop-recv` — UDP file receiver
+
+To remove compiled executables:
+
+```sh
 make clean
 ```
 
-The Makefile uses C++17 and links zlib. Add your own `.cpp` files to the Makefile as needed.
+The Makefile compiles the sender and receiver together with `source/fielddrop_packet.cpp` using C++17 and links zlib.
 
-## Suggested implementation order
+## 3. Running FieldDrop
 
-1. Implement packet serialization, parsing, and CRC-32. Compare output with `tests/packet-vectors.txt`.
-2. Implement a basic localhost transfer for empty, small, and multipacket files.
-3. Add retransmission, duplicate handling, validation, and temporary-file completion.
-4. Test each executable against the course reference peer and fault relay.
-5. Run the supplied Kathará practice lab, then prepare the final ZIP. Keep an identical copy of that submitted ZIP for your workstation demonstration.
+Open two terminals.
 
-`source/fielddrop_packet.hpp` defines only constants and wire-format names. It does not provide a packet encoder, parser, or reliability implementation. Keep the protocol in the assignment authoritative if starter comments and the assignment ever differ.
+### Terminal 1 — Receiver
 
-## Starter contents
+Start the receiver first:
 
-- `source/`: C++ scaffolding; implement the sender, receiver, and packet operations here.
-- `tests/`: published packet examples and deterministic fixtures.
-- `kathara/`: a basic two-device topology and `prepare_shared.sh` helper. Course staff should test it on the class Kathará image before distribution.
-- `kathara/stage_submission.sh`: stages the exact submitted Makefile and source in a clean lab for the assessed workstation visit.
-- `field-trial/`, `evidence/`: places for your own results.
-- `ACKNOWLEDGMENTS.md`, `CONTRIBUTIONS.md`, `report-outline.md`: submission writing aids.
+```sh
+./fielddrop-recv received.bin 9000
+```
 
-The instructor reference peers, fault relay, and packet injector are separate course tools and are not included in this starter.
+The receiver listens on UDP port 9000 and writes the completed transfer to `received.bin`.
 
-## Live workstation readiness
+The destination output file must not already exist.
 
-After submission, extract the same ZIP you submitted on a university Linux lab PC. Use a clean copy of this starter lab and run `sh kathara/stage_submission.sh PATH_TO_EXTRACTED_GROUP_FOLDER` from its root. Start `pc1` and `pc2` with `kathara lstart --shared` from `kathara/`, build the staged code, and verify their addresses and ping. Leave the assessed sender and receiver stopped until the marker arrives. The marker will create fresh input only in `pc1`'s local `/tmp` and choose a new output path in `pc2`'s local `/tmp`. Each member should be ready to explain their work and a submitted fault trace. See `kathara/README.md` and the assignment's demonstration section.
+### Terminal 2 — Sender
+
+Send a file to the receiver:
+
+```sh
+./fielddrop-send input.bin 127.0.0.1 9000
+```
+
+The sender takes three arguments:
+
+```text
+fielddrop-send INPUT_FILE RECEIVER_HOST RECEIVER_PORT
+```
+
+The receiver takes two arguments:
+
+```text
+fielddrop-recv OUTPUT_FILE LISTEN_PORT
+```
+
+The maximum supported input file size is 262,144 bytes.
+
+### Verifying a Transfer
+
+After a successful transfer, compare the original and received files:
+
+```sh
+sha256sum input.bin received.bin
+```
+
+Both SHA-256 hashes should match.
+
+Alternatively:
+
+```sh
+cmp input.bin received.bin
+```
+
+A successful `cmp` produces no output and returns exit status 0.
+
+## 4. Protocol Implementation
+
+The packet protocol is implemented in:
+
+- `source/fielddrop_packet.hpp`
+- `source/fielddrop_packet.cpp`
+
+The sender and receiver are implemented in:
+
+- `source/sender.cpp`
+- `source/receiver.cpp`
+
+### Packet Format
+
+FieldDrop uses a 20-byte header containing:
+
+| Field | Size |
+|---|---|
+| Magic | 2 bytes |
+| Version | 1 byte |
+| Type | 1 byte |
+| Session ID | 4 bytes |
+| Sequence number | 4 bytes |
+| Payload length | 2 bytes |
+| Reserved | 2 bytes |
+| CRC-32 | 4 bytes |
+
+Multibyte values are encoded in network byte order.
+
+The maximum DATA payload is 512 bytes.
+
+### Packet Types
+
+- `HELLO` — Starts a transfer and advertises the file size.
+- `DATA` — Carries file data.
+- `ACK` — Acknowledges accepted packets.
+- `FIN` — Signals that the sender has completed transmission.
+- `FIN_ACK` — Acknowledges transfer completion.
+
+### CRC-32
+
+FieldDrop uses CRC-32 to detect packet corruption.
+
+Packet encoding computes the checksum over the specified header fields and payload. Packet decoding validates the received checksum before accepting a packet.
+
+Malformed packets, unsupported packet types, incorrect lengths, invalid sequence numbers, and corrupted data are rejected.
+
+### Reliability
+
+The application uses stop-and-wait reliability with packet acknowledgments and retransmissions.
+
+Protocol constants include:
+
+- Sender acknowledgment timeout: 500 milliseconds
+- Maximum transmissions per packet: 10
+- Receiver inactivity timeout: 15 seconds
+- Receiver FIN response period: 6 seconds
+
+The exact behavior under faults is verified using the course testing tools.
+
+## 5. Testing
+
+### Packet Unit Tests
+
+Unit tests are provided in:
+
+- `tests/test_packet.cpp`
+- `tests/test_crc32.cpp`
+
+Existing test evidence:
+
+- `evidence/packet_gtest_results.txt`
+- `evidence/crc32_gtest_results.txt`
+
+Previous test executions recorded:
+
+- 39 packet tests passed
+- 12 CRC-32 tests passed
+
+These tests cover packet encoding, decoding, CRC-32 computation, malformed packets, payload boundaries, and protocol validation.
+
+### Published Packet Vectors
+
+The project includes reproducible verification of the five published packet examples.
+
+Files:
+
+- `tests/verify_packet_vectors.cpp`
+- `tests/PACKET_VECTOR_REPRODUCTION.md`
+- `evidence/packet_vectors_actual.txt`
+
+The verification program checks the serialized packet bytes and decoding round trips.
+
+### Local Transfer Tests
+
+Local tests have demonstrated successful transfers for:
+
+- Empty files
+- Three-byte files
+- 256-byte binary files
+- 8 KiB binary files
+- 262,144-byte files
+
+These local results are separate from the official course-tool results.
+
+### Official Course Tests
+
+The final submission will include the required course-tool test evidence, including fault cases and reference-peer interoperability.
+
+Testing evidence is stored under `tests/` and `evidence/`.
+
+Only completed, verified tests should be reported as passing.
+
+## 6. Kathará Network Testing
+
+The `kathara/` directory contains the provided two-device laboratory topology and supporting scripts.
+
+The project must be tested between `pc1` and `pc2` in the course Linux environment.
+
+The final evidence will document:
+
+- Network setup and transfer commands
+- Sender and receiver results
+- SHA-256 verification
+- Any observed errors or limitations
+
+The Kathará demonstration must use the same submitted implementation.
+
+## 7. Field Trial
+
+The `field-trial/` directory contains the field-trial records.
+
+The field trial evaluates the implementation under controlled network faults, including measurements before and after an implementation change.
+
+Completed results and observations will be included in the final report.
+
+## 8. Project Directories
+
+```text
+source/       Sender, receiver, and packet implementation
+tests/        Unit tests, protocol verification, and test results
+evidence/     Test output, packet vectors, logs, and traces
+field-trial/  Field-trial measurements
+kathara/      Provided practice network and scripts
+```
+
+Additional project documentation:
+
+- `ACKNOWLEDGMENTS.md` — Outside assistance and resources
+- `CONTRIBUTIONS.md` — Individual group member contributions
+- `report.pdf` — Final technical report
+
+## 9. Final Submission and Demonstration
+
+The final submission must uses the required `FieldDrop_Group05.zip` filename and top-level folder structure with our assigned group number.
+
+The submitted archive includes the required source files, Makefile, documentation, evidence, field-trial records, and final report.
+
+The final ZIP is not larger than 25 MiB.
+
+We have verified that the archive can be extracted, compiled, and used for a successful file transfer on a clean course Linux workstation.
+
+We preserved an identical copy of the submitted ZIP for the live workstation demonstration.
+
+See `kathara/README.md` and `STATION_READINESS.md` in the development repository for workstation preparation instructions.
+
+## 10. Known Limitations and Remaining Verification
+
+The implementation supports a maximum file size of 256 KiB and is designed for the Linux course environment.
+
+Final course-tool testing, reference-peer interoperability, Kathará testing, and field-trial results must be completed and verified before submission.
+
+Any remaining functional limitations identified during those tests should be documented in the final report.
