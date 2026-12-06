@@ -203,7 +203,7 @@ The final submission will include the required course-tool test evidence, includ
 
 Testing evidence is stored under `tests/` and `evidence/`.
 
-Only completed, verified tests should be reported as passing.
+Only completed, verified tests will be reported as passing.
 
 ## 6. Kathará Network Testing
 
