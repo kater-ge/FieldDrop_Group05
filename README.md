@@ -33,7 +33,7 @@ To remove compiled executables:
 make clean
 ```
 
-The Makefile compiles the sender and receiver together with `source/fielddrop_packet.cpp` using C++17 and links zlib.
+The Makefile compiles the sender and receiver together with `source/fielddrop_packet.cpp` using C++17. The Makefile also links zlib, although the packet CRC-32 calculation is implemented directly in `fielddrop_packet.cpp`.
 
 ## 3. Running FieldDrop
 
