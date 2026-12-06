@@ -246,7 +246,7 @@ Additional project documentation:
 
 ## 9. Final Submission and Demonstration
 
-The final submission must uses the required `FieldDrop_Group05.zip` filename and top-level folder structure with our assigned group number.
+The final submission uses the required `FieldDrop_Group05.zip` filename and top-level folder structure with our assigned group number.
 
 The submitted archive includes the required source files, Makefile, documentation, evidence, field-trial records, and final report.
 
@@ -262,6 +262,3 @@ See `kathara/README.md` and `STATION_READINESS.md` in the development repository
 
 The implementation supports a maximum file size of 256 KiB and is designed for the Linux course environment.
 
-Final course-tool testing, reference-peer interoperability, Kathará testing, and field-trial results must be completed and verified before submission.
-
-Any remaining functional limitations identified during those tests should be documented in the final report.
