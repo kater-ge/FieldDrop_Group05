@@ -9,7 +9,6 @@ The project implements a sender, receiver, packet serialization and parsing, CRC
 - Linux environment
 - C++17-compatible compiler (`g++`)
 - GNU Make
-- zlib development library
 - GoogleTest (for unit tests)
 - Kathará (lab testing)
 
