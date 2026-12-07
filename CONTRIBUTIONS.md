@@ -36,7 +36,9 @@
 - Developed receiver-side packet processing, file writing, acknowledgment generation, and transfer completion.
 
 **Testing and documentation**
-- [Add verified receiver tests, reference-peer testing, and debugging performed.]
-- [Add receiver state diagram and final report contributions.]
+- Tested the receiver locally and in Kathará.
+- Passed official cases 11–14 and 16–18 using the reference sender.
+- Verified SHA-256 hashes and saved test evidence.
+- Updated README.md with receiver implementation and test results.
 
 ## Shared Group Work
