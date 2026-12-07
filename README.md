@@ -150,6 +150,12 @@ Protocol constants include:
 - Receiver FIN response period: 6 seconds
 
 The exact behavior under faults is verified using the course testing tools.
+### Receiver Implementation
+- Handles HELLO, DATA and FIN packets.
+- Tracks session ID, endpoint and sequence numbers.
+- Prevents duplicate DATA from being written twice.
+- Ignores invalid packets and early FIN.
+- Protects existing files and removes incomplete transfers.
 
 ## 5. Testing
 
@@ -203,6 +209,20 @@ The final submission will include the required course-tool test evidence, includ
 Testing evidence is stored under `tests/` and `evidence/`.
 
 Only completed, verified tests will be reported as passing.
+
+#### Receiver Testing
+Tested using the official reference sender in Kathará.
+
+| Case | Test | Result |
+|------|------|---------|
+| 11 | Duplicate DATA | PASS |
+| 12 | Wrong session ID | PASS |
+| 13 | Wrong endpoint | PASS |
+| 14 | Early FIN | PASS |
+| 16 | Existing output | PASS |
+| 17 | Permanent packet loss | PASS |
+| 18 | Invalid version | PASS |
+All 7 tests passed. SHA-256 hashes matched for successful transfers.
 
 ## 6. Kathará Network Testing
 
