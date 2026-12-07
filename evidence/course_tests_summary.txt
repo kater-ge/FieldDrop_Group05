@@ -1,0 +1,31 @@
+FieldDrop Official Course-Tool Testing Summary
+
+Environment: Ubuntu Linux through WSL
+Tools: Instructor-provided FieldDrop course-testing package
+Configuration: Group sender + group receiver
+
+Official tests:
+Cases 1-14: PASS — transferred bytes match
+Case 15: PASS — oversized input rejected
+Case 16: PASS — existing output unchanged
+Case 17: PASS — permanent loss failed and no output remains
+Case 18: PASS — transferred bytes match
+
+Total: 18/18 PASS
+
+Reference-peer interoperability:
+Case 8 — Group sender + reference receiver: PASS
+Case 8 — Reference sender + group receiver: PASS
+
+Total: 2/2 PASS
+
+Notable fault trace:
+Case 8 — DATA sequence 1 was delivered, but its ACK was dropped.
+The sender retransmitted DATA sequence 1 after approximately 523 ms.
+The retransmission was acknowledged, and the transfer completed.
+
+Supporting evidence:
+evidence/course-tests/
+evidence/reference-tests/
+
+All results were obtained from the instructor-provided run_case.sh script.

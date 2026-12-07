@@ -1,0 +1,16 @@
+Sender input validation successful
+File loaded successfully: 0 bytes
+Session ID generated successfully
+Total DATA packets: 0
+UDP socket created successfully
+ACK timeout configured successfully
+Sending HELLO packet
+Sent packet sequence 0 (attempt 1)
+ACK received for sequence 0
+HELLO handshake successful
+All DATA packets acknowledged
+Sending FIN packet
+Sent packet sequence 1 (attempt 1)
+ACK received for sequence 1
+FIN_ACK received successfully
+File transfer completed successfully

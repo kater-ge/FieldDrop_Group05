@@ -1,0 +1,64 @@
+Sender input validation successful
+File loaded successfully: 8192 bytes
+Session ID generated successfully
+Total DATA packets: 16
+UDP socket created successfully
+ACK timeout configured successfully
+Sending HELLO packet
+Sent packet sequence 0 (attempt 1)
+ACK received for sequence 0
+HELLO handshake successful
+Sending DATA sequence 1: 512 bytes
+Sent packet sequence 1 (attempt 1)
+ACK received for sequence 1
+Sending DATA sequence 2: 512 bytes
+Sent packet sequence 2 (attempt 1)
+ACK received for sequence 2
+Sending DATA sequence 3: 512 bytes
+Sent packet sequence 3 (attempt 1)
+ACK received for sequence 3
+Sending DATA sequence 4: 512 bytes
+Sent packet sequence 4 (attempt 1)
+ACK received for sequence 4
+Sending DATA sequence 5: 512 bytes
+Sent packet sequence 5 (attempt 1)
+ACK received for sequence 5
+Sending DATA sequence 6: 512 bytes
+Sent packet sequence 6 (attempt 1)
+ACK received for sequence 6
+Sending DATA sequence 7: 512 bytes
+Sent packet sequence 7 (attempt 1)
+ACK received for sequence 7
+Sending DATA sequence 8: 512 bytes
+Sent packet sequence 8 (attempt 1)
+ACK received for sequence 8
+Sending DATA sequence 9: 512 bytes
+Sent packet sequence 9 (attempt 1)
+ACK received for sequence 9
+Sending DATA sequence 10: 512 bytes
+Sent packet sequence 10 (attempt 1)
+ACK received for sequence 10
+Sending DATA sequence 11: 512 bytes
+Sent packet sequence 11 (attempt 1)
+ACK received for sequence 11
+Sending DATA sequence 12: 512 bytes
+Sent packet sequence 12 (attempt 1)
+ACK received for sequence 12
+Sending DATA sequence 13: 512 bytes
+Sent packet sequence 13 (attempt 1)
+ACK received for sequence 13
+Sending DATA sequence 14: 512 bytes
+Sent packet sequence 14 (attempt 1)
+ACK received for sequence 14
+Sending DATA sequence 15: 512 bytes
+Sent packet sequence 15 (attempt 1)
+ACK received for sequence 15
+Sending DATA sequence 16: 512 bytes
+Sent packet sequence 16 (attempt 1)
+ACK received for sequence 16
+All DATA packets acknowledged
+Sending FIN packet
+Sent packet sequence 17 (attempt 1)
+ACK received for sequence 17
+FIN_ACK received successfully
+File transfer completed successfully
