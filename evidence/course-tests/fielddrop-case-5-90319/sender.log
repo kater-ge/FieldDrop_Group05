@@ -1,0 +1,1552 @@
+Sender input validation successful
+File loaded successfully: 262144 bytes
+Session ID generated successfully
+Total DATA packets: 512
+UDP socket created successfully
+ACK timeout configured successfully
+Sending HELLO packet
+Sent packet sequence 0 (attempt 1)
+ACK received for sequence 0
+HELLO handshake successful
+Sending DATA sequence 1: 512 bytes
+Sent packet sequence 1 (attempt 1)
+ACK received for sequence 1
+Sending DATA sequence 2: 512 bytes
+Sent packet sequence 2 (attempt 1)
+ACK received for sequence 2
+Sending DATA sequence 3: 512 bytes
+Sent packet sequence 3 (attempt 1)
+ACK received for sequence 3
+Sending DATA sequence 4: 512 bytes
+Sent packet sequence 4 (attempt 1)
+ACK received for sequence 4
+Sending DATA sequence 5: 512 bytes
+Sent packet sequence 5 (attempt 1)
+ACK received for sequence 5
+Sending DATA sequence 6: 512 bytes
+Sent packet sequence 6 (attempt 1)
+ACK received for sequence 6
+Sending DATA sequence 7: 512 bytes
+Sent packet sequence 7 (attempt 1)
+ACK received for sequence 7
+Sending DATA sequence 8: 512 bytes
+Sent packet sequence 8 (attempt 1)
+ACK received for sequence 8
+Sending DATA sequence 9: 512 bytes
+Sent packet sequence 9 (attempt 1)
+ACK received for sequence 9
+Sending DATA sequence 10: 512 bytes
+Sent packet sequence 10 (attempt 1)
+ACK received for sequence 10
+Sending DATA sequence 11: 512 bytes
+Sent packet sequence 11 (attempt 1)
+ACK received for sequence 11
+Sending DATA sequence 12: 512 bytes
+Sent packet sequence 12 (attempt 1)
+ACK received for sequence 12
+Sending DATA sequence 13: 512 bytes
+Sent packet sequence 13 (attempt 1)
+ACK received for sequence 13
+Sending DATA sequence 14: 512 bytes
+Sent packet sequence 14 (attempt 1)
+ACK received for sequence 14
+Sending DATA sequence 15: 512 bytes
+Sent packet sequence 15 (attempt 1)
+ACK received for sequence 15
+Sending DATA sequence 16: 512 bytes
+Sent packet sequence 16 (attempt 1)
+ACK received for sequence 16
+Sending DATA sequence 17: 512 bytes
+Sent packet sequence 17 (attempt 1)
+ACK received for sequence 17
+Sending DATA sequence 18: 512 bytes
+Sent packet sequence 18 (attempt 1)
+ACK received for sequence 18
+Sending DATA sequence 19: 512 bytes
+Sent packet sequence 19 (attempt 1)
+ACK received for sequence 19
+Sending DATA sequence 20: 512 bytes
+Sent packet sequence 20 (attempt 1)
+ACK received for sequence 20
+Sending DATA sequence 21: 512 bytes
+Sent packet sequence 21 (attempt 1)
+ACK received for sequence 21
+Sending DATA sequence 22: 512 bytes
+Sent packet sequence 22 (attempt 1)
+ACK received for sequence 22
+Sending DATA sequence 23: 512 bytes
+Sent packet sequence 23 (attempt 1)
+ACK received for sequence 23
+Sending DATA sequence 24: 512 bytes
+Sent packet sequence 24 (attempt 1)
+ACK received for sequence 24
+Sending DATA sequence 25: 512 bytes
+Sent packet sequence 25 (attempt 1)
+ACK received for sequence 25
+Sending DATA sequence 26: 512 bytes
+Sent packet sequence 26 (attempt 1)
+ACK received for sequence 26
+Sending DATA sequence 27: 512 bytes
+Sent packet sequence 27 (attempt 1)
+ACK received for sequence 27
+Sending DATA sequence 28: 512 bytes
+Sent packet sequence 28 (attempt 1)
+ACK received for sequence 28
+Sending DATA sequence 29: 512 bytes
+Sent packet sequence 29 (attempt 1)
+ACK received for sequence 29
+Sending DATA sequence 30: 512 bytes
+Sent packet sequence 30 (attempt 1)
+ACK received for sequence 30
+Sending DATA sequence 31: 512 bytes
+Sent packet sequence 31 (attempt 1)
+ACK received for sequence 31
+Sending DATA sequence 32: 512 bytes
+Sent packet sequence 32 (attempt 1)
+ACK received for sequence 32
+Sending DATA sequence 33: 512 bytes
+Sent packet sequence 33 (attempt 1)
+ACK received for sequence 33
+Sending DATA sequence 34: 512 bytes
+Sent packet sequence 34 (attempt 1)
+ACK received for sequence 34
+Sending DATA sequence 35: 512 bytes
+Sent packet sequence 35 (attempt 1)
+ACK received for sequence 35
+Sending DATA sequence 36: 512 bytes
+Sent packet sequence 36 (attempt 1)
+ACK received for sequence 36
+Sending DATA sequence 37: 512 bytes
+Sent packet sequence 37 (attempt 1)
+ACK received for sequence 37
+Sending DATA sequence 38: 512 bytes
+Sent packet sequence 38 (attempt 1)
+ACK received for sequence 38
+Sending DATA sequence 39: 512 bytes
+Sent packet sequence 39 (attempt 1)
+ACK received for sequence 39
+Sending DATA sequence 40: 512 bytes
+Sent packet sequence 40 (attempt 1)
+ACK received for sequence 40
+Sending DATA sequence 41: 512 bytes
+Sent packet sequence 41 (attempt 1)
+ACK received for sequence 41
+Sending DATA sequence 42: 512 bytes
+Sent packet sequence 42 (attempt 1)
+ACK received for sequence 42
+Sending DATA sequence 43: 512 bytes
+Sent packet sequence 43 (attempt 1)
+ACK received for sequence 43
+Sending DATA sequence 44: 512 bytes
+Sent packet sequence 44 (attempt 1)
+ACK received for sequence 44
+Sending DATA sequence 45: 512 bytes
+Sent packet sequence 45 (attempt 1)
+ACK received for sequence 45
+Sending DATA sequence 46: 512 bytes
+Sent packet sequence 46 (attempt 1)
+ACK received for sequence 46
+Sending DATA sequence 47: 512 bytes
+Sent packet sequence 47 (attempt 1)
+ACK received for sequence 47
+Sending DATA sequence 48: 512 bytes
+Sent packet sequence 48 (attempt 1)
+ACK received for sequence 48
+Sending DATA sequence 49: 512 bytes
+Sent packet sequence 49 (attempt 1)
+ACK received for sequence 49
+Sending DATA sequence 50: 512 bytes
+Sent packet sequence 50 (attempt 1)
+ACK received for sequence 50
+Sending DATA sequence 51: 512 bytes
+Sent packet sequence 51 (attempt 1)
+ACK received for sequence 51
+Sending DATA sequence 52: 512 bytes
+Sent packet sequence 52 (attempt 1)
+ACK received for sequence 52
+Sending DATA sequence 53: 512 bytes
+Sent packet sequence 53 (attempt 1)
+ACK received for sequence 53
+Sending DATA sequence 54: 512 bytes
+Sent packet sequence 54 (attempt 1)
+ACK received for sequence 54
+Sending DATA sequence 55: 512 bytes
+Sent packet sequence 55 (attempt 1)
+ACK received for sequence 55
+Sending DATA sequence 56: 512 bytes
+Sent packet sequence 56 (attempt 1)
+ACK received for sequence 56
+Sending DATA sequence 57: 512 bytes
+Sent packet sequence 57 (attempt 1)
+ACK received for sequence 57
+Sending DATA sequence 58: 512 bytes
+Sent packet sequence 58 (attempt 1)
+ACK received for sequence 58
+Sending DATA sequence 59: 512 bytes
+Sent packet sequence 59 (attempt 1)
+ACK received for sequence 59
+Sending DATA sequence 60: 512 bytes
+Sent packet sequence 60 (attempt 1)
+ACK received for sequence 60
+Sending DATA sequence 61: 512 bytes
+Sent packet sequence 61 (attempt 1)
+ACK received for sequence 61
+Sending DATA sequence 62: 512 bytes
+Sent packet sequence 62 (attempt 1)
+ACK received for sequence 62
+Sending DATA sequence 63: 512 bytes
+Sent packet sequence 63 (attempt 1)
+ACK received for sequence 63
+Sending DATA sequence 64: 512 bytes
+Sent packet sequence 64 (attempt 1)
+ACK received for sequence 64
+Sending DATA sequence 65: 512 bytes
+Sent packet sequence 65 (attempt 1)
+ACK received for sequence 65
+Sending DATA sequence 66: 512 bytes
+Sent packet sequence 66 (attempt 1)
+ACK received for sequence 66
+Sending DATA sequence 67: 512 bytes
+Sent packet sequence 67 (attempt 1)
+ACK received for sequence 67
+Sending DATA sequence 68: 512 bytes
+Sent packet sequence 68 (attempt 1)
+ACK received for sequence 68
+Sending DATA sequence 69: 512 bytes
+Sent packet sequence 69 (attempt 1)
+ACK received for sequence 69
+Sending DATA sequence 70: 512 bytes
+Sent packet sequence 70 (attempt 1)
+ACK received for sequence 70
+Sending DATA sequence 71: 512 bytes
+Sent packet sequence 71 (attempt 1)
+ACK received for sequence 71
+Sending DATA sequence 72: 512 bytes
+Sent packet sequence 72 (attempt 1)
+ACK received for sequence 72
+Sending DATA sequence 73: 512 bytes
+Sent packet sequence 73 (attempt 1)
+ACK received for sequence 73
+Sending DATA sequence 74: 512 bytes
+Sent packet sequence 74 (attempt 1)
+ACK received for sequence 74
+Sending DATA sequence 75: 512 bytes
+Sent packet sequence 75 (attempt 1)
+ACK received for sequence 75
+Sending DATA sequence 76: 512 bytes
+Sent packet sequence 76 (attempt 1)
+ACK received for sequence 76
+Sending DATA sequence 77: 512 bytes
+Sent packet sequence 77 (attempt 1)
+ACK received for sequence 77
+Sending DATA sequence 78: 512 bytes
+Sent packet sequence 78 (attempt 1)
+ACK received for sequence 78
+Sending DATA sequence 79: 512 bytes
+Sent packet sequence 79 (attempt 1)
+ACK received for sequence 79
+Sending DATA sequence 80: 512 bytes
+Sent packet sequence 80 (attempt 1)
+ACK received for sequence 80
+Sending DATA sequence 81: 512 bytes
+Sent packet sequence 81 (attempt 1)
+ACK received for sequence 81
+Sending DATA sequence 82: 512 bytes
+Sent packet sequence 82 (attempt 1)
+ACK received for sequence 82
+Sending DATA sequence 83: 512 bytes
+Sent packet sequence 83 (attempt 1)
+ACK received for sequence 83
+Sending DATA sequence 84: 512 bytes
+Sent packet sequence 84 (attempt 1)
+ACK received for sequence 84
+Sending DATA sequence 85: 512 bytes
+Sent packet sequence 85 (attempt 1)
+ACK received for sequence 85
+Sending DATA sequence 86: 512 bytes
+Sent packet sequence 86 (attempt 1)
+ACK received for sequence 86
+Sending DATA sequence 87: 512 bytes
+Sent packet sequence 87 (attempt 1)
+ACK received for sequence 87
+Sending DATA sequence 88: 512 bytes
+Sent packet sequence 88 (attempt 1)
+ACK received for sequence 88
+Sending DATA sequence 89: 512 bytes
+Sent packet sequence 89 (attempt 1)
+ACK received for sequence 89
+Sending DATA sequence 90: 512 bytes
+Sent packet sequence 90 (attempt 1)
+ACK received for sequence 90
+Sending DATA sequence 91: 512 bytes
+Sent packet sequence 91 (attempt 1)
+ACK received for sequence 91
+Sending DATA sequence 92: 512 bytes
+Sent packet sequence 92 (attempt 1)
+ACK received for sequence 92
+Sending DATA sequence 93: 512 bytes
+Sent packet sequence 93 (attempt 1)
+ACK received for sequence 93
+Sending DATA sequence 94: 512 bytes
+Sent packet sequence 94 (attempt 1)
+ACK received for sequence 94
+Sending DATA sequence 95: 512 bytes
+Sent packet sequence 95 (attempt 1)
+ACK received for sequence 95
+Sending DATA sequence 96: 512 bytes
+Sent packet sequence 96 (attempt 1)
+ACK received for sequence 96
+Sending DATA sequence 97: 512 bytes
+Sent packet sequence 97 (attempt 1)
+ACK received for sequence 97
+Sending DATA sequence 98: 512 bytes
+Sent packet sequence 98 (attempt 1)
+ACK received for sequence 98
+Sending DATA sequence 99: 512 bytes
+Sent packet sequence 99 (attempt 1)
+ACK received for sequence 99
+Sending DATA sequence 100: 512 bytes
+Sent packet sequence 100 (attempt 1)
+ACK received for sequence 100
+Sending DATA sequence 101: 512 bytes
+Sent packet sequence 101 (attempt 1)
+ACK received for sequence 101
+Sending DATA sequence 102: 512 bytes
+Sent packet sequence 102 (attempt 1)
+ACK received for sequence 102
+Sending DATA sequence 103: 512 bytes
+Sent packet sequence 103 (attempt 1)
+ACK received for sequence 103
+Sending DATA sequence 104: 512 bytes
+Sent packet sequence 104 (attempt 1)
+ACK received for sequence 104
+Sending DATA sequence 105: 512 bytes
+Sent packet sequence 105 (attempt 1)
+ACK received for sequence 105
+Sending DATA sequence 106: 512 bytes
+Sent packet sequence 106 (attempt 1)
+ACK received for sequence 106
+Sending DATA sequence 107: 512 bytes
+Sent packet sequence 107 (attempt 1)
+ACK received for sequence 107
+Sending DATA sequence 108: 512 bytes
+Sent packet sequence 108 (attempt 1)
+ACK received for sequence 108
+Sending DATA sequence 109: 512 bytes
+Sent packet sequence 109 (attempt 1)
+ACK received for sequence 109
+Sending DATA sequence 110: 512 bytes
+Sent packet sequence 110 (attempt 1)
+ACK received for sequence 110
+Sending DATA sequence 111: 512 bytes
+Sent packet sequence 111 (attempt 1)
+ACK received for sequence 111
+Sending DATA sequence 112: 512 bytes
+Sent packet sequence 112 (attempt 1)
+ACK received for sequence 112
+Sending DATA sequence 113: 512 bytes
+Sent packet sequence 113 (attempt 1)
+ACK received for sequence 113
+Sending DATA sequence 114: 512 bytes
+Sent packet sequence 114 (attempt 1)
+ACK received for sequence 114
+Sending DATA sequence 115: 512 bytes
+Sent packet sequence 115 (attempt 1)
+ACK received for sequence 115
+Sending DATA sequence 116: 512 bytes
+Sent packet sequence 116 (attempt 1)
+ACK received for sequence 116
+Sending DATA sequence 117: 512 bytes
+Sent packet sequence 117 (attempt 1)
+ACK received for sequence 117
+Sending DATA sequence 118: 512 bytes
+Sent packet sequence 118 (attempt 1)
+ACK received for sequence 118
+Sending DATA sequence 119: 512 bytes
+Sent packet sequence 119 (attempt 1)
+ACK received for sequence 119
+Sending DATA sequence 120: 512 bytes
+Sent packet sequence 120 (attempt 1)
+ACK received for sequence 120
+Sending DATA sequence 121: 512 bytes
+Sent packet sequence 121 (attempt 1)
+ACK received for sequence 121
+Sending DATA sequence 122: 512 bytes
+Sent packet sequence 122 (attempt 1)
+ACK received for sequence 122
+Sending DATA sequence 123: 512 bytes
+Sent packet sequence 123 (attempt 1)
+ACK received for sequence 123
+Sending DATA sequence 124: 512 bytes
+Sent packet sequence 124 (attempt 1)
+ACK received for sequence 124
+Sending DATA sequence 125: 512 bytes
+Sent packet sequence 125 (attempt 1)
+ACK received for sequence 125
+Sending DATA sequence 126: 512 bytes
+Sent packet sequence 126 (attempt 1)
+ACK received for sequence 126
+Sending DATA sequence 127: 512 bytes
+Sent packet sequence 127 (attempt 1)
+ACK received for sequence 127
+Sending DATA sequence 128: 512 bytes
+Sent packet sequence 128 (attempt 1)
+ACK received for sequence 128
+Sending DATA sequence 129: 512 bytes
+Sent packet sequence 129 (attempt 1)
+ACK received for sequence 129
+Sending DATA sequence 130: 512 bytes
+Sent packet sequence 130 (attempt 1)
+ACK received for sequence 130
+Sending DATA sequence 131: 512 bytes
+Sent packet sequence 131 (attempt 1)
+ACK received for sequence 131
+Sending DATA sequence 132: 512 bytes
+Sent packet sequence 132 (attempt 1)
+ACK received for sequence 132
+Sending DATA sequence 133: 512 bytes
+Sent packet sequence 133 (attempt 1)
+ACK received for sequence 133
+Sending DATA sequence 134: 512 bytes
+Sent packet sequence 134 (attempt 1)
+ACK received for sequence 134
+Sending DATA sequence 135: 512 bytes
+Sent packet sequence 135 (attempt 1)
+ACK received for sequence 135
+Sending DATA sequence 136: 512 bytes
+Sent packet sequence 136 (attempt 1)
+ACK received for sequence 136
+Sending DATA sequence 137: 512 bytes
+Sent packet sequence 137 (attempt 1)
+ACK received for sequence 137
+Sending DATA sequence 138: 512 bytes
+Sent packet sequence 138 (attempt 1)
+ACK received for sequence 138
+Sending DATA sequence 139: 512 bytes
+Sent packet sequence 139 (attempt 1)
+ACK received for sequence 139
+Sending DATA sequence 140: 512 bytes
+Sent packet sequence 140 (attempt 1)
+ACK received for sequence 140
+Sending DATA sequence 141: 512 bytes
+Sent packet sequence 141 (attempt 1)
+ACK received for sequence 141
+Sending DATA sequence 142: 512 bytes
+Sent packet sequence 142 (attempt 1)
+ACK received for sequence 142
+Sending DATA sequence 143: 512 bytes
+Sent packet sequence 143 (attempt 1)
+ACK received for sequence 143
+Sending DATA sequence 144: 512 bytes
+Sent packet sequence 144 (attempt 1)
+ACK received for sequence 144
+Sending DATA sequence 145: 512 bytes
+Sent packet sequence 145 (attempt 1)
+ACK received for sequence 145
+Sending DATA sequence 146: 512 bytes
+Sent packet sequence 146 (attempt 1)
+ACK received for sequence 146
+Sending DATA sequence 147: 512 bytes
+Sent packet sequence 147 (attempt 1)
+ACK received for sequence 147
+Sending DATA sequence 148: 512 bytes
+Sent packet sequence 148 (attempt 1)
+ACK received for sequence 148
+Sending DATA sequence 149: 512 bytes
+Sent packet sequence 149 (attempt 1)
+ACK received for sequence 149
+Sending DATA sequence 150: 512 bytes
+Sent packet sequence 150 (attempt 1)
+ACK received for sequence 150
+Sending DATA sequence 151: 512 bytes
+Sent packet sequence 151 (attempt 1)
+ACK received for sequence 151
+Sending DATA sequence 152: 512 bytes
+Sent packet sequence 152 (attempt 1)
+ACK received for sequence 152
+Sending DATA sequence 153: 512 bytes
+Sent packet sequence 153 (attempt 1)
+ACK received for sequence 153
+Sending DATA sequence 154: 512 bytes
+Sent packet sequence 154 (attempt 1)
+ACK received for sequence 154
+Sending DATA sequence 155: 512 bytes
+Sent packet sequence 155 (attempt 1)
+ACK received for sequence 155
+Sending DATA sequence 156: 512 bytes
+Sent packet sequence 156 (attempt 1)
+ACK received for sequence 156
+Sending DATA sequence 157: 512 bytes
+Sent packet sequence 157 (attempt 1)
+ACK received for sequence 157
+Sending DATA sequence 158: 512 bytes
+Sent packet sequence 158 (attempt 1)
+ACK received for sequence 158
+Sending DATA sequence 159: 512 bytes
+Sent packet sequence 159 (attempt 1)
+ACK received for sequence 159
+Sending DATA sequence 160: 512 bytes
+Sent packet sequence 160 (attempt 1)
+ACK received for sequence 160
+Sending DATA sequence 161: 512 bytes
+Sent packet sequence 161 (attempt 1)
+ACK received for sequence 161
+Sending DATA sequence 162: 512 bytes
+Sent packet sequence 162 (attempt 1)
+ACK received for sequence 162
+Sending DATA sequence 163: 512 bytes
+Sent packet sequence 163 (attempt 1)
+ACK received for sequence 163
+Sending DATA sequence 164: 512 bytes
+Sent packet sequence 164 (attempt 1)
+ACK received for sequence 164
+Sending DATA sequence 165: 512 bytes
+Sent packet sequence 165 (attempt 1)
+ACK received for sequence 165
+Sending DATA sequence 166: 512 bytes
+Sent packet sequence 166 (attempt 1)
+ACK received for sequence 166
+Sending DATA sequence 167: 512 bytes
+Sent packet sequence 167 (attempt 1)
+ACK received for sequence 167
+Sending DATA sequence 168: 512 bytes
+Sent packet sequence 168 (attempt 1)
+ACK received for sequence 168
+Sending DATA sequence 169: 512 bytes
+Sent packet sequence 169 (attempt 1)
+ACK received for sequence 169
+Sending DATA sequence 170: 512 bytes
+Sent packet sequence 170 (attempt 1)
+ACK received for sequence 170
+Sending DATA sequence 171: 512 bytes
+Sent packet sequence 171 (attempt 1)
+ACK received for sequence 171
+Sending DATA sequence 172: 512 bytes
+Sent packet sequence 172 (attempt 1)
+ACK received for sequence 172
+Sending DATA sequence 173: 512 bytes
+Sent packet sequence 173 (attempt 1)
+ACK received for sequence 173
+Sending DATA sequence 174: 512 bytes
+Sent packet sequence 174 (attempt 1)
+ACK received for sequence 174
+Sending DATA sequence 175: 512 bytes
+Sent packet sequence 175 (attempt 1)
+ACK received for sequence 175
+Sending DATA sequence 176: 512 bytes
+Sent packet sequence 176 (attempt 1)
+ACK received for sequence 176
+Sending DATA sequence 177: 512 bytes
+Sent packet sequence 177 (attempt 1)
+ACK received for sequence 177
+Sending DATA sequence 178: 512 bytes
+Sent packet sequence 178 (attempt 1)
+ACK received for sequence 178
+Sending DATA sequence 179: 512 bytes
+Sent packet sequence 179 (attempt 1)
+ACK received for sequence 179
+Sending DATA sequence 180: 512 bytes
+Sent packet sequence 180 (attempt 1)
+ACK received for sequence 180
+Sending DATA sequence 181: 512 bytes
+Sent packet sequence 181 (attempt 1)
+ACK received for sequence 181
+Sending DATA sequence 182: 512 bytes
+Sent packet sequence 182 (attempt 1)
+ACK received for sequence 182
+Sending DATA sequence 183: 512 bytes
+Sent packet sequence 183 (attempt 1)
+ACK received for sequence 183
+Sending DATA sequence 184: 512 bytes
+Sent packet sequence 184 (attempt 1)
+ACK received for sequence 184
+Sending DATA sequence 185: 512 bytes
+Sent packet sequence 185 (attempt 1)
+ACK received for sequence 185
+Sending DATA sequence 186: 512 bytes
+Sent packet sequence 186 (attempt 1)
+ACK received for sequence 186
+Sending DATA sequence 187: 512 bytes
+Sent packet sequence 187 (attempt 1)
+ACK received for sequence 187
+Sending DATA sequence 188: 512 bytes
+Sent packet sequence 188 (attempt 1)
+ACK received for sequence 188
+Sending DATA sequence 189: 512 bytes
+Sent packet sequence 189 (attempt 1)
+ACK received for sequence 189
+Sending DATA sequence 190: 512 bytes
+Sent packet sequence 190 (attempt 1)
+ACK received for sequence 190
+Sending DATA sequence 191: 512 bytes
+Sent packet sequence 191 (attempt 1)
+ACK received for sequence 191
+Sending DATA sequence 192: 512 bytes
+Sent packet sequence 192 (attempt 1)
+ACK received for sequence 192
+Sending DATA sequence 193: 512 bytes
+Sent packet sequence 193 (attempt 1)
+ACK received for sequence 193
+Sending DATA sequence 194: 512 bytes
+Sent packet sequence 194 (attempt 1)
+ACK received for sequence 194
+Sending DATA sequence 195: 512 bytes
+Sent packet sequence 195 (attempt 1)
+ACK received for sequence 195
+Sending DATA sequence 196: 512 bytes
+Sent packet sequence 196 (attempt 1)
+ACK received for sequence 196
+Sending DATA sequence 197: 512 bytes
+Sent packet sequence 197 (attempt 1)
+ACK received for sequence 197
+Sending DATA sequence 198: 512 bytes
+Sent packet sequence 198 (attempt 1)
+ACK received for sequence 198
+Sending DATA sequence 199: 512 bytes
+Sent packet sequence 199 (attempt 1)
+ACK received for sequence 199
+Sending DATA sequence 200: 512 bytes
+Sent packet sequence 200 (attempt 1)
+ACK received for sequence 200
+Sending DATA sequence 201: 512 bytes
+Sent packet sequence 201 (attempt 1)
+ACK received for sequence 201
+Sending DATA sequence 202: 512 bytes
+Sent packet sequence 202 (attempt 1)
+ACK received for sequence 202
+Sending DATA sequence 203: 512 bytes
+Sent packet sequence 203 (attempt 1)
+ACK received for sequence 203
+Sending DATA sequence 204: 512 bytes
+Sent packet sequence 204 (attempt 1)
+ACK received for sequence 204
+Sending DATA sequence 205: 512 bytes
+Sent packet sequence 205 (attempt 1)
+ACK received for sequence 205
+Sending DATA sequence 206: 512 bytes
+Sent packet sequence 206 (attempt 1)
+ACK received for sequence 206
+Sending DATA sequence 207: 512 bytes
+Sent packet sequence 207 (attempt 1)
+ACK received for sequence 207
+Sending DATA sequence 208: 512 bytes
+Sent packet sequence 208 (attempt 1)
+ACK received for sequence 208
+Sending DATA sequence 209: 512 bytes
+Sent packet sequence 209 (attempt 1)
+ACK received for sequence 209
+Sending DATA sequence 210: 512 bytes
+Sent packet sequence 210 (attempt 1)
+ACK received for sequence 210
+Sending DATA sequence 211: 512 bytes
+Sent packet sequence 211 (attempt 1)
+ACK received for sequence 211
+Sending DATA sequence 212: 512 bytes
+Sent packet sequence 212 (attempt 1)
+ACK received for sequence 212
+Sending DATA sequence 213: 512 bytes
+Sent packet sequence 213 (attempt 1)
+ACK received for sequence 213
+Sending DATA sequence 214: 512 bytes
+Sent packet sequence 214 (attempt 1)
+ACK received for sequence 214
+Sending DATA sequence 215: 512 bytes
+Sent packet sequence 215 (attempt 1)
+ACK received for sequence 215
+Sending DATA sequence 216: 512 bytes
+Sent packet sequence 216 (attempt 1)
+ACK received for sequence 216
+Sending DATA sequence 217: 512 bytes
+Sent packet sequence 217 (attempt 1)
+ACK received for sequence 217
+Sending DATA sequence 218: 512 bytes
+Sent packet sequence 218 (attempt 1)
+ACK received for sequence 218
+Sending DATA sequence 219: 512 bytes
+Sent packet sequence 219 (attempt 1)
+ACK received for sequence 219
+Sending DATA sequence 220: 512 bytes
+Sent packet sequence 220 (attempt 1)
+ACK received for sequence 220
+Sending DATA sequence 221: 512 bytes
+Sent packet sequence 221 (attempt 1)
+ACK received for sequence 221
+Sending DATA sequence 222: 512 bytes
+Sent packet sequence 222 (attempt 1)
+ACK received for sequence 222
+Sending DATA sequence 223: 512 bytes
+Sent packet sequence 223 (attempt 1)
+ACK received for sequence 223
+Sending DATA sequence 224: 512 bytes
+Sent packet sequence 224 (attempt 1)
+ACK received for sequence 224
+Sending DATA sequence 225: 512 bytes
+Sent packet sequence 225 (attempt 1)
+ACK received for sequence 225
+Sending DATA sequence 226: 512 bytes
+Sent packet sequence 226 (attempt 1)
+ACK received for sequence 226
+Sending DATA sequence 227: 512 bytes
+Sent packet sequence 227 (attempt 1)
+ACK received for sequence 227
+Sending DATA sequence 228: 512 bytes
+Sent packet sequence 228 (attempt 1)
+ACK received for sequence 228
+Sending DATA sequence 229: 512 bytes
+Sent packet sequence 229 (attempt 1)
+ACK received for sequence 229
+Sending DATA sequence 230: 512 bytes
+Sent packet sequence 230 (attempt 1)
+ACK received for sequence 230
+Sending DATA sequence 231: 512 bytes
+Sent packet sequence 231 (attempt 1)
+ACK received for sequence 231
+Sending DATA sequence 232: 512 bytes
+Sent packet sequence 232 (attempt 1)
+ACK received for sequence 232
+Sending DATA sequence 233: 512 bytes
+Sent packet sequence 233 (attempt 1)
+ACK received for sequence 233
+Sending DATA sequence 234: 512 bytes
+Sent packet sequence 234 (attempt 1)
+ACK received for sequence 234
+Sending DATA sequence 235: 512 bytes
+Sent packet sequence 235 (attempt 1)
+ACK received for sequence 235
+Sending DATA sequence 236: 512 bytes
+Sent packet sequence 236 (attempt 1)
+ACK received for sequence 236
+Sending DATA sequence 237: 512 bytes
+Sent packet sequence 237 (attempt 1)
+ACK received for sequence 237
+Sending DATA sequence 238: 512 bytes
+Sent packet sequence 238 (attempt 1)
+ACK received for sequence 238
+Sending DATA sequence 239: 512 bytes
+Sent packet sequence 239 (attempt 1)
+ACK received for sequence 239
+Sending DATA sequence 240: 512 bytes
+Sent packet sequence 240 (attempt 1)
+ACK received for sequence 240
+Sending DATA sequence 241: 512 bytes
+Sent packet sequence 241 (attempt 1)
+ACK received for sequence 241
+Sending DATA sequence 242: 512 bytes
+Sent packet sequence 242 (attempt 1)
+ACK received for sequence 242
+Sending DATA sequence 243: 512 bytes
+Sent packet sequence 243 (attempt 1)
+ACK received for sequence 243
+Sending DATA sequence 244: 512 bytes
+Sent packet sequence 244 (attempt 1)
+ACK received for sequence 244
+Sending DATA sequence 245: 512 bytes
+Sent packet sequence 245 (attempt 1)
+ACK received for sequence 245
+Sending DATA sequence 246: 512 bytes
+Sent packet sequence 246 (attempt 1)
+ACK received for sequence 246
+Sending DATA sequence 247: 512 bytes
+Sent packet sequence 247 (attempt 1)
+ACK received for sequence 247
+Sending DATA sequence 248: 512 bytes
+Sent packet sequence 248 (attempt 1)
+ACK received for sequence 248
+Sending DATA sequence 249: 512 bytes
+Sent packet sequence 249 (attempt 1)
+ACK received for sequence 249
+Sending DATA sequence 250: 512 bytes
+Sent packet sequence 250 (attempt 1)
+ACK received for sequence 250
+Sending DATA sequence 251: 512 bytes
+Sent packet sequence 251 (attempt 1)
+ACK received for sequence 251
+Sending DATA sequence 252: 512 bytes
+Sent packet sequence 252 (attempt 1)
+ACK received for sequence 252
+Sending DATA sequence 253: 512 bytes
+Sent packet sequence 253 (attempt 1)
+ACK received for sequence 253
+Sending DATA sequence 254: 512 bytes
+Sent packet sequence 254 (attempt 1)
+ACK received for sequence 254
+Sending DATA sequence 255: 512 bytes
+Sent packet sequence 255 (attempt 1)
+ACK received for sequence 255
+Sending DATA sequence 256: 512 bytes
+Sent packet sequence 256 (attempt 1)
+ACK received for sequence 256
+Sending DATA sequence 257: 512 bytes
+Sent packet sequence 257 (attempt 1)
+ACK received for sequence 257
+Sending DATA sequence 258: 512 bytes
+Sent packet sequence 258 (attempt 1)
+ACK received for sequence 258
+Sending DATA sequence 259: 512 bytes
+Sent packet sequence 259 (attempt 1)
+ACK received for sequence 259
+Sending DATA sequence 260: 512 bytes
+Sent packet sequence 260 (attempt 1)
+ACK received for sequence 260
+Sending DATA sequence 261: 512 bytes
+Sent packet sequence 261 (attempt 1)
+ACK received for sequence 261
+Sending DATA sequence 262: 512 bytes
+Sent packet sequence 262 (attempt 1)
+ACK received for sequence 262
+Sending DATA sequence 263: 512 bytes
+Sent packet sequence 263 (attempt 1)
+ACK received for sequence 263
+Sending DATA sequence 264: 512 bytes
+Sent packet sequence 264 (attempt 1)
+ACK received for sequence 264
+Sending DATA sequence 265: 512 bytes
+Sent packet sequence 265 (attempt 1)
+ACK received for sequence 265
+Sending DATA sequence 266: 512 bytes
+Sent packet sequence 266 (attempt 1)
+ACK received for sequence 266
+Sending DATA sequence 267: 512 bytes
+Sent packet sequence 267 (attempt 1)
+ACK received for sequence 267
+Sending DATA sequence 268: 512 bytes
+Sent packet sequence 268 (attempt 1)
+ACK received for sequence 268
+Sending DATA sequence 269: 512 bytes
+Sent packet sequence 269 (attempt 1)
+ACK received for sequence 269
+Sending DATA sequence 270: 512 bytes
+Sent packet sequence 270 (attempt 1)
+ACK received for sequence 270
+Sending DATA sequence 271: 512 bytes
+Sent packet sequence 271 (attempt 1)
+ACK received for sequence 271
+Sending DATA sequence 272: 512 bytes
+Sent packet sequence 272 (attempt 1)
+ACK received for sequence 272
+Sending DATA sequence 273: 512 bytes
+Sent packet sequence 273 (attempt 1)
+ACK received for sequence 273
+Sending DATA sequence 274: 512 bytes
+Sent packet sequence 274 (attempt 1)
+ACK received for sequence 274
+Sending DATA sequence 275: 512 bytes
+Sent packet sequence 275 (attempt 1)
+ACK received for sequence 275
+Sending DATA sequence 276: 512 bytes
+Sent packet sequence 276 (attempt 1)
+ACK received for sequence 276
+Sending DATA sequence 277: 512 bytes
+Sent packet sequence 277 (attempt 1)
+ACK received for sequence 277
+Sending DATA sequence 278: 512 bytes
+Sent packet sequence 278 (attempt 1)
+ACK received for sequence 278
+Sending DATA sequence 279: 512 bytes
+Sent packet sequence 279 (attempt 1)
+ACK received for sequence 279
+Sending DATA sequence 280: 512 bytes
+Sent packet sequence 280 (attempt 1)
+ACK received for sequence 280
+Sending DATA sequence 281: 512 bytes
+Sent packet sequence 281 (attempt 1)
+ACK received for sequence 281
+Sending DATA sequence 282: 512 bytes
+Sent packet sequence 282 (attempt 1)
+ACK received for sequence 282
+Sending DATA sequence 283: 512 bytes
+Sent packet sequence 283 (attempt 1)
+ACK received for sequence 283
+Sending DATA sequence 284: 512 bytes
+Sent packet sequence 284 (attempt 1)
+ACK received for sequence 284
+Sending DATA sequence 285: 512 bytes
+Sent packet sequence 285 (attempt 1)
+ACK received for sequence 285
+Sending DATA sequence 286: 512 bytes
+Sent packet sequence 286 (attempt 1)
+ACK received for sequence 286
+Sending DATA sequence 287: 512 bytes
+Sent packet sequence 287 (attempt 1)
+ACK received for sequence 287
+Sending DATA sequence 288: 512 bytes
+Sent packet sequence 288 (attempt 1)
+ACK received for sequence 288
+Sending DATA sequence 289: 512 bytes
+Sent packet sequence 289 (attempt 1)
+ACK received for sequence 289
+Sending DATA sequence 290: 512 bytes
+Sent packet sequence 290 (attempt 1)
+ACK received for sequence 290
+Sending DATA sequence 291: 512 bytes
+Sent packet sequence 291 (attempt 1)
+ACK received for sequence 291
+Sending DATA sequence 292: 512 bytes
+Sent packet sequence 292 (attempt 1)
+ACK received for sequence 292
+Sending DATA sequence 293: 512 bytes
+Sent packet sequence 293 (attempt 1)
+ACK received for sequence 293
+Sending DATA sequence 294: 512 bytes
+Sent packet sequence 294 (attempt 1)
+ACK received for sequence 294
+Sending DATA sequence 295: 512 bytes
+Sent packet sequence 295 (attempt 1)
+ACK received for sequence 295
+Sending DATA sequence 296: 512 bytes
+Sent packet sequence 296 (attempt 1)
+ACK received for sequence 296
+Sending DATA sequence 297: 512 bytes
+Sent packet sequence 297 (attempt 1)
+ACK received for sequence 297
+Sending DATA sequence 298: 512 bytes
+Sent packet sequence 298 (attempt 1)
+ACK received for sequence 298
+Sending DATA sequence 299: 512 bytes
+Sent packet sequence 299 (attempt 1)
+ACK received for sequence 299
+Sending DATA sequence 300: 512 bytes
+Sent packet sequence 300 (attempt 1)
+ACK received for sequence 300
+Sending DATA sequence 301: 512 bytes
+Sent packet sequence 301 (attempt 1)
+ACK received for sequence 301
+Sending DATA sequence 302: 512 bytes
+Sent packet sequence 302 (attempt 1)
+ACK received for sequence 302
+Sending DATA sequence 303: 512 bytes
+Sent packet sequence 303 (attempt 1)
+ACK received for sequence 303
+Sending DATA sequence 304: 512 bytes
+Sent packet sequence 304 (attempt 1)
+ACK received for sequence 304
+Sending DATA sequence 305: 512 bytes
+Sent packet sequence 305 (attempt 1)
+ACK received for sequence 305
+Sending DATA sequence 306: 512 bytes
+Sent packet sequence 306 (attempt 1)
+ACK received for sequence 306
+Sending DATA sequence 307: 512 bytes
+Sent packet sequence 307 (attempt 1)
+ACK received for sequence 307
+Sending DATA sequence 308: 512 bytes
+Sent packet sequence 308 (attempt 1)
+ACK received for sequence 308
+Sending DATA sequence 309: 512 bytes
+Sent packet sequence 309 (attempt 1)
+ACK received for sequence 309
+Sending DATA sequence 310: 512 bytes
+Sent packet sequence 310 (attempt 1)
+ACK received for sequence 310
+Sending DATA sequence 311: 512 bytes
+Sent packet sequence 311 (attempt 1)
+ACK received for sequence 311
+Sending DATA sequence 312: 512 bytes
+Sent packet sequence 312 (attempt 1)
+ACK received for sequence 312
+Sending DATA sequence 313: 512 bytes
+Sent packet sequence 313 (attempt 1)
+ACK received for sequence 313
+Sending DATA sequence 314: 512 bytes
+Sent packet sequence 314 (attempt 1)
+ACK received for sequence 314
+Sending DATA sequence 315: 512 bytes
+Sent packet sequence 315 (attempt 1)
+ACK received for sequence 315
+Sending DATA sequence 316: 512 bytes
+Sent packet sequence 316 (attempt 1)
+ACK received for sequence 316
+Sending DATA sequence 317: 512 bytes
+Sent packet sequence 317 (attempt 1)
+ACK received for sequence 317
+Sending DATA sequence 318: 512 bytes
+Sent packet sequence 318 (attempt 1)
+ACK received for sequence 318
+Sending DATA sequence 319: 512 bytes
+Sent packet sequence 319 (attempt 1)
+ACK received for sequence 319
+Sending DATA sequence 320: 512 bytes
+Sent packet sequence 320 (attempt 1)
+ACK received for sequence 320
+Sending DATA sequence 321: 512 bytes
+Sent packet sequence 321 (attempt 1)
+ACK received for sequence 321
+Sending DATA sequence 322: 512 bytes
+Sent packet sequence 322 (attempt 1)
+ACK received for sequence 322
+Sending DATA sequence 323: 512 bytes
+Sent packet sequence 323 (attempt 1)
+ACK received for sequence 323
+Sending DATA sequence 324: 512 bytes
+Sent packet sequence 324 (attempt 1)
+ACK received for sequence 324
+Sending DATA sequence 325: 512 bytes
+Sent packet sequence 325 (attempt 1)
+ACK received for sequence 325
+Sending DATA sequence 326: 512 bytes
+Sent packet sequence 326 (attempt 1)
+ACK received for sequence 326
+Sending DATA sequence 327: 512 bytes
+Sent packet sequence 327 (attempt 1)
+ACK received for sequence 327
+Sending DATA sequence 328: 512 bytes
+Sent packet sequence 328 (attempt 1)
+ACK received for sequence 328
+Sending DATA sequence 329: 512 bytes
+Sent packet sequence 329 (attempt 1)
+ACK received for sequence 329
+Sending DATA sequence 330: 512 bytes
+Sent packet sequence 330 (attempt 1)
+ACK received for sequence 330
+Sending DATA sequence 331: 512 bytes
+Sent packet sequence 331 (attempt 1)
+ACK received for sequence 331
+Sending DATA sequence 332: 512 bytes
+Sent packet sequence 332 (attempt 1)
+ACK received for sequence 332
+Sending DATA sequence 333: 512 bytes
+Sent packet sequence 333 (attempt 1)
+ACK received for sequence 333
+Sending DATA sequence 334: 512 bytes
+Sent packet sequence 334 (attempt 1)
+ACK received for sequence 334
+Sending DATA sequence 335: 512 bytes
+Sent packet sequence 335 (attempt 1)
+ACK received for sequence 335
+Sending DATA sequence 336: 512 bytes
+Sent packet sequence 336 (attempt 1)
+ACK received for sequence 336
+Sending DATA sequence 337: 512 bytes
+Sent packet sequence 337 (attempt 1)
+ACK received for sequence 337
+Sending DATA sequence 338: 512 bytes
+Sent packet sequence 338 (attempt 1)
+ACK received for sequence 338
+Sending DATA sequence 339: 512 bytes
+Sent packet sequence 339 (attempt 1)
+ACK received for sequence 339
+Sending DATA sequence 340: 512 bytes
+Sent packet sequence 340 (attempt 1)
+ACK received for sequence 340
+Sending DATA sequence 341: 512 bytes
+Sent packet sequence 341 (attempt 1)
+ACK received for sequence 341
+Sending DATA sequence 342: 512 bytes
+Sent packet sequence 342 (attempt 1)
+ACK received for sequence 342
+Sending DATA sequence 343: 512 bytes
+Sent packet sequence 343 (attempt 1)
+ACK received for sequence 343
+Sending DATA sequence 344: 512 bytes
+Sent packet sequence 344 (attempt 1)
+ACK received for sequence 344
+Sending DATA sequence 345: 512 bytes
+Sent packet sequence 345 (attempt 1)
+ACK received for sequence 345
+Sending DATA sequence 346: 512 bytes
+Sent packet sequence 346 (attempt 1)
+ACK received for sequence 346
+Sending DATA sequence 347: 512 bytes
+Sent packet sequence 347 (attempt 1)
+ACK received for sequence 347
+Sending DATA sequence 348: 512 bytes
+Sent packet sequence 348 (attempt 1)
+ACK received for sequence 348
+Sending DATA sequence 349: 512 bytes
+Sent packet sequence 349 (attempt 1)
+ACK received for sequence 349
+Sending DATA sequence 350: 512 bytes
+Sent packet sequence 350 (attempt 1)
+ACK received for sequence 350
+Sending DATA sequence 351: 512 bytes
+Sent packet sequence 351 (attempt 1)
+ACK received for sequence 351
+Sending DATA sequence 352: 512 bytes
+Sent packet sequence 352 (attempt 1)
+ACK received for sequence 352
+Sending DATA sequence 353: 512 bytes
+Sent packet sequence 353 (attempt 1)
+ACK received for sequence 353
+Sending DATA sequence 354: 512 bytes
+Sent packet sequence 354 (attempt 1)
+ACK received for sequence 354
+Sending DATA sequence 355: 512 bytes
+Sent packet sequence 355 (attempt 1)
+ACK received for sequence 355
+Sending DATA sequence 356: 512 bytes
+Sent packet sequence 356 (attempt 1)
+ACK received for sequence 356
+Sending DATA sequence 357: 512 bytes
+Sent packet sequence 357 (attempt 1)
+ACK received for sequence 357
+Sending DATA sequence 358: 512 bytes
+Sent packet sequence 358 (attempt 1)
+ACK received for sequence 358
+Sending DATA sequence 359: 512 bytes
+Sent packet sequence 359 (attempt 1)
+ACK received for sequence 359
+Sending DATA sequence 360: 512 bytes
+Sent packet sequence 360 (attempt 1)
+ACK received for sequence 360
+Sending DATA sequence 361: 512 bytes
+Sent packet sequence 361 (attempt 1)
+ACK received for sequence 361
+Sending DATA sequence 362: 512 bytes
+Sent packet sequence 362 (attempt 1)
+ACK received for sequence 362
+Sending DATA sequence 363: 512 bytes
+Sent packet sequence 363 (attempt 1)
+ACK received for sequence 363
+Sending DATA sequence 364: 512 bytes
+Sent packet sequence 364 (attempt 1)
+ACK received for sequence 364
+Sending DATA sequence 365: 512 bytes
+Sent packet sequence 365 (attempt 1)
+ACK received for sequence 365
+Sending DATA sequence 366: 512 bytes
+Sent packet sequence 366 (attempt 1)
+ACK received for sequence 366
+Sending DATA sequence 367: 512 bytes
+Sent packet sequence 367 (attempt 1)
+ACK received for sequence 367
+Sending DATA sequence 368: 512 bytes
+Sent packet sequence 368 (attempt 1)
+ACK received for sequence 368
+Sending DATA sequence 369: 512 bytes
+Sent packet sequence 369 (attempt 1)
+ACK received for sequence 369
+Sending DATA sequence 370: 512 bytes
+Sent packet sequence 370 (attempt 1)
+ACK received for sequence 370
+Sending DATA sequence 371: 512 bytes
+Sent packet sequence 371 (attempt 1)
+ACK received for sequence 371
+Sending DATA sequence 372: 512 bytes
+Sent packet sequence 372 (attempt 1)
+ACK received for sequence 372
+Sending DATA sequence 373: 512 bytes
+Sent packet sequence 373 (attempt 1)
+ACK received for sequence 373
+Sending DATA sequence 374: 512 bytes
+Sent packet sequence 374 (attempt 1)
+ACK received for sequence 374
+Sending DATA sequence 375: 512 bytes
+Sent packet sequence 375 (attempt 1)
+ACK received for sequence 375
+Sending DATA sequence 376: 512 bytes
+Sent packet sequence 376 (attempt 1)
+ACK received for sequence 376
+Sending DATA sequence 377: 512 bytes
+Sent packet sequence 377 (attempt 1)
+ACK received for sequence 377
+Sending DATA sequence 378: 512 bytes
+Sent packet sequence 378 (attempt 1)
+ACK received for sequence 378
+Sending DATA sequence 379: 512 bytes
+Sent packet sequence 379 (attempt 1)
+ACK received for sequence 379
+Sending DATA sequence 380: 512 bytes
+Sent packet sequence 380 (attempt 1)
+ACK received for sequence 380
+Sending DATA sequence 381: 512 bytes
+Sent packet sequence 381 (attempt 1)
+ACK received for sequence 381
+Sending DATA sequence 382: 512 bytes
+Sent packet sequence 382 (attempt 1)
+ACK received for sequence 382
+Sending DATA sequence 383: 512 bytes
+Sent packet sequence 383 (attempt 1)
+ACK received for sequence 383
+Sending DATA sequence 384: 512 bytes
+Sent packet sequence 384 (attempt 1)
+ACK received for sequence 384
+Sending DATA sequence 385: 512 bytes
+Sent packet sequence 385 (attempt 1)
+ACK received for sequence 385
+Sending DATA sequence 386: 512 bytes
+Sent packet sequence 386 (attempt 1)
+ACK received for sequence 386
+Sending DATA sequence 387: 512 bytes
+Sent packet sequence 387 (attempt 1)
+ACK received for sequence 387
+Sending DATA sequence 388: 512 bytes
+Sent packet sequence 388 (attempt 1)
+ACK received for sequence 388
+Sending DATA sequence 389: 512 bytes
+Sent packet sequence 389 (attempt 1)
+ACK received for sequence 389
+Sending DATA sequence 390: 512 bytes
+Sent packet sequence 390 (attempt 1)
+ACK received for sequence 390
+Sending DATA sequence 391: 512 bytes
+Sent packet sequence 391 (attempt 1)
+ACK received for sequence 391
+Sending DATA sequence 392: 512 bytes
+Sent packet sequence 392 (attempt 1)
+ACK received for sequence 392
+Sending DATA sequence 393: 512 bytes
+Sent packet sequence 393 (attempt 1)
+ACK received for sequence 393
+Sending DATA sequence 394: 512 bytes
+Sent packet sequence 394 (attempt 1)
+ACK received for sequence 394
+Sending DATA sequence 395: 512 bytes
+Sent packet sequence 395 (attempt 1)
+ACK received for sequence 395
+Sending DATA sequence 396: 512 bytes
+Sent packet sequence 396 (attempt 1)
+ACK received for sequence 396
+Sending DATA sequence 397: 512 bytes
+Sent packet sequence 397 (attempt 1)
+ACK received for sequence 397
+Sending DATA sequence 398: 512 bytes
+Sent packet sequence 398 (attempt 1)
+ACK received for sequence 398
+Sending DATA sequence 399: 512 bytes
+Sent packet sequence 399 (attempt 1)
+ACK received for sequence 399
+Sending DATA sequence 400: 512 bytes
+Sent packet sequence 400 (attempt 1)
+ACK received for sequence 400
+Sending DATA sequence 401: 512 bytes
+Sent packet sequence 401 (attempt 1)
+ACK received for sequence 401
+Sending DATA sequence 402: 512 bytes
+Sent packet sequence 402 (attempt 1)
+ACK received for sequence 402
+Sending DATA sequence 403: 512 bytes
+Sent packet sequence 403 (attempt 1)
+ACK received for sequence 403
+Sending DATA sequence 404: 512 bytes
+Sent packet sequence 404 (attempt 1)
+ACK received for sequence 404
+Sending DATA sequence 405: 512 bytes
+Sent packet sequence 405 (attempt 1)
+ACK received for sequence 405
+Sending DATA sequence 406: 512 bytes
+Sent packet sequence 406 (attempt 1)
+ACK received for sequence 406
+Sending DATA sequence 407: 512 bytes
+Sent packet sequence 407 (attempt 1)
+ACK received for sequence 407
+Sending DATA sequence 408: 512 bytes
+Sent packet sequence 408 (attempt 1)
+ACK received for sequence 408
+Sending DATA sequence 409: 512 bytes
+Sent packet sequence 409 (attempt 1)
+ACK received for sequence 409
+Sending DATA sequence 410: 512 bytes
+Sent packet sequence 410 (attempt 1)
+ACK received for sequence 410
+Sending DATA sequence 411: 512 bytes
+Sent packet sequence 411 (attempt 1)
+ACK received for sequence 411
+Sending DATA sequence 412: 512 bytes
+Sent packet sequence 412 (attempt 1)
+ACK received for sequence 412
+Sending DATA sequence 413: 512 bytes
+Sent packet sequence 413 (attempt 1)
+ACK received for sequence 413
+Sending DATA sequence 414: 512 bytes
+Sent packet sequence 414 (attempt 1)
+ACK received for sequence 414
+Sending DATA sequence 415: 512 bytes
+Sent packet sequence 415 (attempt 1)
+ACK received for sequence 415
+Sending DATA sequence 416: 512 bytes
+Sent packet sequence 416 (attempt 1)
+ACK received for sequence 416
+Sending DATA sequence 417: 512 bytes
+Sent packet sequence 417 (attempt 1)
+ACK received for sequence 417
+Sending DATA sequence 418: 512 bytes
+Sent packet sequence 418 (attempt 1)
+ACK received for sequence 418
+Sending DATA sequence 419: 512 bytes
+Sent packet sequence 419 (attempt 1)
+ACK received for sequence 419
+Sending DATA sequence 420: 512 bytes
+Sent packet sequence 420 (attempt 1)
+ACK received for sequence 420
+Sending DATA sequence 421: 512 bytes
+Sent packet sequence 421 (attempt 1)
+ACK received for sequence 421
+Sending DATA sequence 422: 512 bytes
+Sent packet sequence 422 (attempt 1)
+ACK received for sequence 422
+Sending DATA sequence 423: 512 bytes
+Sent packet sequence 423 (attempt 1)
+ACK received for sequence 423
+Sending DATA sequence 424: 512 bytes
+Sent packet sequence 424 (attempt 1)
+ACK received for sequence 424
+Sending DATA sequence 425: 512 bytes
+Sent packet sequence 425 (attempt 1)
+ACK received for sequence 425
+Sending DATA sequence 426: 512 bytes
+Sent packet sequence 426 (attempt 1)
+ACK received for sequence 426
+Sending DATA sequence 427: 512 bytes
+Sent packet sequence 427 (attempt 1)
+ACK received for sequence 427
+Sending DATA sequence 428: 512 bytes
+Sent packet sequence 428 (attempt 1)
+ACK received for sequence 428
+Sending DATA sequence 429: 512 bytes
+Sent packet sequence 429 (attempt 1)
+ACK received for sequence 429
+Sending DATA sequence 430: 512 bytes
+Sent packet sequence 430 (attempt 1)
+ACK received for sequence 430
+Sending DATA sequence 431: 512 bytes
+Sent packet sequence 431 (attempt 1)
+ACK received for sequence 431
+Sending DATA sequence 432: 512 bytes
+Sent packet sequence 432 (attempt 1)
+ACK received for sequence 432
+Sending DATA sequence 433: 512 bytes
+Sent packet sequence 433 (attempt 1)
+ACK received for sequence 433
+Sending DATA sequence 434: 512 bytes
+Sent packet sequence 434 (attempt 1)
+ACK received for sequence 434
+Sending DATA sequence 435: 512 bytes
+Sent packet sequence 435 (attempt 1)
+ACK received for sequence 435
+Sending DATA sequence 436: 512 bytes
+Sent packet sequence 436 (attempt 1)
+ACK received for sequence 436
+Sending DATA sequence 437: 512 bytes
+Sent packet sequence 437 (attempt 1)
+ACK received for sequence 437
+Sending DATA sequence 438: 512 bytes
+Sent packet sequence 438 (attempt 1)
+ACK received for sequence 438
+Sending DATA sequence 439: 512 bytes
+Sent packet sequence 439 (attempt 1)
+ACK received for sequence 439
+Sending DATA sequence 440: 512 bytes
+Sent packet sequence 440 (attempt 1)
+ACK received for sequence 440
+Sending DATA sequence 441: 512 bytes
+Sent packet sequence 441 (attempt 1)
+ACK received for sequence 441
+Sending DATA sequence 442: 512 bytes
+Sent packet sequence 442 (attempt 1)
+ACK received for sequence 442
+Sending DATA sequence 443: 512 bytes
+Sent packet sequence 443 (attempt 1)
+ACK received for sequence 443
+Sending DATA sequence 444: 512 bytes
+Sent packet sequence 444 (attempt 1)
+ACK received for sequence 444
+Sending DATA sequence 445: 512 bytes
+Sent packet sequence 445 (attempt 1)
+ACK received for sequence 445
+Sending DATA sequence 446: 512 bytes
+Sent packet sequence 446 (attempt 1)
+ACK received for sequence 446
+Sending DATA sequence 447: 512 bytes
+Sent packet sequence 447 (attempt 1)
+ACK received for sequence 447
+Sending DATA sequence 448: 512 bytes
+Sent packet sequence 448 (attempt 1)
+ACK received for sequence 448
+Sending DATA sequence 449: 512 bytes
+Sent packet sequence 449 (attempt 1)
+ACK received for sequence 449
+Sending DATA sequence 450: 512 bytes
+Sent packet sequence 450 (attempt 1)
+ACK received for sequence 450
+Sending DATA sequence 451: 512 bytes
+Sent packet sequence 451 (attempt 1)
+ACK received for sequence 451
+Sending DATA sequence 452: 512 bytes
+Sent packet sequence 452 (attempt 1)
+ACK received for sequence 452
+Sending DATA sequence 453: 512 bytes
+Sent packet sequence 453 (attempt 1)
+ACK received for sequence 453
+Sending DATA sequence 454: 512 bytes
+Sent packet sequence 454 (attempt 1)
+ACK received for sequence 454
+Sending DATA sequence 455: 512 bytes
+Sent packet sequence 455 (attempt 1)
+ACK received for sequence 455
+Sending DATA sequence 456: 512 bytes
+Sent packet sequence 456 (attempt 1)
+ACK received for sequence 456
+Sending DATA sequence 457: 512 bytes
+Sent packet sequence 457 (attempt 1)
+ACK received for sequence 457
+Sending DATA sequence 458: 512 bytes
+Sent packet sequence 458 (attempt 1)
+ACK received for sequence 458
+Sending DATA sequence 459: 512 bytes
+Sent packet sequence 459 (attempt 1)
+ACK received for sequence 459
+Sending DATA sequence 460: 512 bytes
+Sent packet sequence 460 (attempt 1)
+ACK received for sequence 460
+Sending DATA sequence 461: 512 bytes
+Sent packet sequence 461 (attempt 1)
+ACK received for sequence 461
+Sending DATA sequence 462: 512 bytes
+Sent packet sequence 462 (attempt 1)
+ACK received for sequence 462
+Sending DATA sequence 463: 512 bytes
+Sent packet sequence 463 (attempt 1)
+ACK received for sequence 463
+Sending DATA sequence 464: 512 bytes
+Sent packet sequence 464 (attempt 1)
+ACK received for sequence 464
+Sending DATA sequence 465: 512 bytes
+Sent packet sequence 465 (attempt 1)
+ACK received for sequence 465
+Sending DATA sequence 466: 512 bytes
+Sent packet sequence 466 (attempt 1)
+ACK received for sequence 466
+Sending DATA sequence 467: 512 bytes
+Sent packet sequence 467 (attempt 1)
+ACK received for sequence 467
+Sending DATA sequence 468: 512 bytes
+Sent packet sequence 468 (attempt 1)
+ACK received for sequence 468
+Sending DATA sequence 469: 512 bytes
+Sent packet sequence 469 (attempt 1)
+ACK received for sequence 469
+Sending DATA sequence 470: 512 bytes
+Sent packet sequence 470 (attempt 1)
+ACK received for sequence 470
+Sending DATA sequence 471: 512 bytes
+Sent packet sequence 471 (attempt 1)
+ACK received for sequence 471
+Sending DATA sequence 472: 512 bytes
+Sent packet sequence 472 (attempt 1)
+ACK received for sequence 472
+Sending DATA sequence 473: 512 bytes
+Sent packet sequence 473 (attempt 1)
+ACK received for sequence 473
+Sending DATA sequence 474: 512 bytes
+Sent packet sequence 474 (attempt 1)
+ACK received for sequence 474
+Sending DATA sequence 475: 512 bytes
+Sent packet sequence 475 (attempt 1)
+ACK received for sequence 475
+Sending DATA sequence 476: 512 bytes
+Sent packet sequence 476 (attempt 1)
+ACK received for sequence 476
+Sending DATA sequence 477: 512 bytes
+Sent packet sequence 477 (attempt 1)
+ACK received for sequence 477
+Sending DATA sequence 478: 512 bytes
+Sent packet sequence 478 (attempt 1)
+ACK received for sequence 478
+Sending DATA sequence 479: 512 bytes
+Sent packet sequence 479 (attempt 1)
+ACK received for sequence 479
+Sending DATA sequence 480: 512 bytes
+Sent packet sequence 480 (attempt 1)
+ACK received for sequence 480
+Sending DATA sequence 481: 512 bytes
+Sent packet sequence 481 (attempt 1)
+ACK received for sequence 481
+Sending DATA sequence 482: 512 bytes
+Sent packet sequence 482 (attempt 1)
+ACK received for sequence 482
+Sending DATA sequence 483: 512 bytes
+Sent packet sequence 483 (attempt 1)
+ACK received for sequence 483
+Sending DATA sequence 484: 512 bytes
+Sent packet sequence 484 (attempt 1)
+ACK received for sequence 484
+Sending DATA sequence 485: 512 bytes
+Sent packet sequence 485 (attempt 1)
+ACK received for sequence 485
+Sending DATA sequence 486: 512 bytes
+Sent packet sequence 486 (attempt 1)
+ACK received for sequence 486
+Sending DATA sequence 487: 512 bytes
+Sent packet sequence 487 (attempt 1)
+ACK received for sequence 487
+Sending DATA sequence 488: 512 bytes
+Sent packet sequence 488 (attempt 1)
+ACK received for sequence 488
+Sending DATA sequence 489: 512 bytes
+Sent packet sequence 489 (attempt 1)
+ACK received for sequence 489
+Sending DATA sequence 490: 512 bytes
+Sent packet sequence 490 (attempt 1)
+ACK received for sequence 490
+Sending DATA sequence 491: 512 bytes
+Sent packet sequence 491 (attempt 1)
+ACK received for sequence 491
+Sending DATA sequence 492: 512 bytes
+Sent packet sequence 492 (attempt 1)
+ACK received for sequence 492
+Sending DATA sequence 493: 512 bytes
+Sent packet sequence 493 (attempt 1)
+ACK received for sequence 493
+Sending DATA sequence 494: 512 bytes
+Sent packet sequence 494 (attempt 1)
+ACK received for sequence 494
+Sending DATA sequence 495: 512 bytes
+Sent packet sequence 495 (attempt 1)
+ACK received for sequence 495
+Sending DATA sequence 496: 512 bytes
+Sent packet sequence 496 (attempt 1)
+ACK received for sequence 496
+Sending DATA sequence 497: 512 bytes
+Sent packet sequence 497 (attempt 1)
+ACK received for sequence 497
+Sending DATA sequence 498: 512 bytes
+Sent packet sequence 498 (attempt 1)
+ACK received for sequence 498
+Sending DATA sequence 499: 512 bytes
+Sent packet sequence 499 (attempt 1)
+ACK received for sequence 499
+Sending DATA sequence 500: 512 bytes
+Sent packet sequence 500 (attempt 1)
+ACK received for sequence 500
+Sending DATA sequence 501: 512 bytes
+Sent packet sequence 501 (attempt 1)
+ACK received for sequence 501
+Sending DATA sequence 502: 512 bytes
+Sent packet sequence 502 (attempt 1)
+ACK received for sequence 502
+Sending DATA sequence 503: 512 bytes
+Sent packet sequence 503 (attempt 1)
+ACK received for sequence 503
+Sending DATA sequence 504: 512 bytes
+Sent packet sequence 504 (attempt 1)
+ACK received for sequence 504
+Sending DATA sequence 505: 512 bytes
+Sent packet sequence 505 (attempt 1)
+ACK received for sequence 505
+Sending DATA sequence 506: 512 bytes
+Sent packet sequence 506 (attempt 1)
+ACK received for sequence 506
+Sending DATA sequence 507: 512 bytes
+Sent packet sequence 507 (attempt 1)
+ACK received for sequence 507
+Sending DATA sequence 508: 512 bytes
+Sent packet sequence 508 (attempt 1)
+ACK received for sequence 508
+Sending DATA sequence 509: 512 bytes
+Sent packet sequence 509 (attempt 1)
+ACK received for sequence 509
+Sending DATA sequence 510: 512 bytes
+Sent packet sequence 510 (attempt 1)
+ACK received for sequence 510
+Sending DATA sequence 511: 512 bytes
+Sent packet sequence 511 (attempt 1)
+ACK received for sequence 511
+Sending DATA sequence 512: 512 bytes
+Sent packet sequence 512 (attempt 1)
+ACK received for sequence 512
+All DATA packets acknowledged
+Sending FIN packet
+Sent packet sequence 513 (attempt 1)
+ACK received for sequence 513
+FIN_ACK received successfully
+File transfer completed successfully

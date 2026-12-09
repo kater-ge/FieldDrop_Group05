@@ -1,0 +1,8 @@
+]633;E;echo "FieldDrop 8 KiB Linux Integration Test";9dd5919a-56de-4ab9-80c9-a89c5244b916]633;CFieldDrop 8 KiB Linux Integration Test
+Environment: Ubuntu WSL
+Input size: 8192 bytes
+
+1435eb8b4338a3e6fa84e69963b80c07dfa94eb5a24ddb13cfd12ec8893a9c2d  /tmp/fielddrop-test-input2.bin
+1435eb8b4338a3e6fa84e69963b80c07dfa94eb5a24ddb13cfd12ec8893a9c2d  /tmp/fielddrop-test-output2.bin
+
+cmp exit status: 0

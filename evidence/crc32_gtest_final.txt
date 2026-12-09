@@ -1,0 +1,33 @@
+Running main() from ./googletest/src/gtest_main.cc
+[==========] Running 12 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 12 tests from CRC32Test
+[ RUN      ] CRC32Test.StandardVector
+[       OK ] CRC32Test.StandardVector (0 ms)
+[ RUN      ] CRC32Test.EmptyInput
+[       OK ] CRC32Test.EmptyInput (0 ms)
+[ RUN      ] CRC32Test.ABCPayload
+[       OK ] CRC32Test.ABCPayload (0 ms)
+[ RUN      ] CRC32Test.FourZeroBytes
+[       OK ] CRC32Test.FourZeroBytes (0 ms)
+[ RUN      ] CRC32Test.FourFFBytes
+[       OK ] CRC32Test.FourFFBytes (0 ms)
+[ RUN      ] CRC32Test.AllByteValues
+[       OK ] CRC32Test.AllByteValues (0 ms)
+[ RUN      ] CRC32Test.HelloWorld
+[       OK ] CRC32Test.HelloWorld (0 ms)
+[ RUN      ] CRC32Test.SingleZeroByte
+[       OK ] CRC32Test.SingleZeroByte (0 ms)
+[ RUN      ] CRC32Test.SingleFFByte
+[       OK ] CRC32Test.SingleFFByte (0 ms)
+[ RUN      ] CRC32Test.DetectsSingleBitChange
+[       OK ] CRC32Test.DetectsSingleBitChange (0 ms)
+[ RUN      ] CRC32Test.DeterministicResult
+[       OK ] CRC32Test.DeterministicResult (0 ms)
+[ RUN      ] CRC32Test.NullPointerWithZeroLength
+[       OK ] CRC32Test.NullPointerWithZeroLength (0 ms)
+[----------] 12 tests from CRC32Test (7 ms total)
+
+[----------] Global test environment tear-down
+[==========] 12 tests from 1 test suite ran. (8 ms total)
+[  PASSED  ] 12 tests.

@@ -1,0 +1,29 @@
+Sender input validation successful
+File loaded successfully: 3 bytes
+Session ID generated successfully
+Total DATA packets: 1
+UDP socket created successfully
+ACK timeout configured successfully
+Sending HELLO packet
+Sent packet sequence 0 (attempt 1)
+ACK timeout
+Sent packet sequence 0 (attempt 2)
+ACK timeout
+Sent packet sequence 0 (attempt 3)
+ACK timeout
+Sent packet sequence 0 (attempt 4)
+ACK timeout
+Sent packet sequence 0 (attempt 5)
+ACK timeout
+Sent packet sequence 0 (attempt 6)
+ACK timeout
+Sent packet sequence 0 (attempt 7)
+ACK timeout
+Sent packet sequence 0 (attempt 8)
+ACK timeout
+Sent packet sequence 0 (attempt 9)
+ACK timeout
+Sent packet sequence 0 (attempt 10)
+ACK timeout
+Maximum transmissions reached for sequence 0
+HELLO handshake failed
