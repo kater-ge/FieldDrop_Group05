@@ -4,7 +4,7 @@
 
 **Design and implementation**
 - Designed and implemented packet serialization and parsing in `source/fielddrop_packet.hpp` and `source/fielddrop_packet.cpp`.
-- Implemented CRC-32 checksum generation and verification using zlib.
+- Implemented CRC-32 checksum generation and verification using the reflected polynomial 0xEDB88320.
 - Implemented packet validation, including header fields, payload lengths, sequence numbers, session-related fields, and packet-type constraints.
 - Integrated the shared packet implementation into the sender and receiver build through the Makefile.
 
@@ -36,7 +36,7 @@
 
 **Documentation**
 - Prepared the sender implementation explanation, design rationale, and sender state diagrams.
-- Documented sender testing results in `tests/sender-test-results.md` and collected supporting evidence in `evidence/sender-tests/`.
+- Documented sender testing results in `evidence/sender-test.txt`
 
 ## Abdullahi Mohamud Abdulle — Receiver Implementation
 
