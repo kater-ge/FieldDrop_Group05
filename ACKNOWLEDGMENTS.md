@@ -35,6 +35,3 @@ The instructor-provided reference peers, fault relay, packet injector, and Katha
 - GoogleTest — packet and CRC-32 unit testing.
 - GNU Make and g++ — compilation and build management.
 - Git and GitHub — version control and collaboration.
-
-## Additional Assistance
-
