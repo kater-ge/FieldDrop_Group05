@@ -1,0 +1,13 @@
+phase,trial,fault_setting,input_file,metric_name,metric_value,notes,sender_exit,receiver_exit,retransmissions,sha256_match,result
+before,1,drop:s2c:ACK:1:first,input_32k.bin,sender_elapsed_ms,574.81,setting=A,0,0,1,True,PASS
+before,2,drop:s2c:ACK:1:first,input_32k.bin,sender_elapsed_ms,595.03,setting=A,0,0,1,True,PASS
+before,3,drop:s2c:ACK:1:first,input_32k.bin,sender_elapsed_ms,574.89,setting=A,0,0,1,True,PASS
+after,1,drop:s2c:ACK:1:first,input_32k.bin,sender_elapsed_ms,572.38,setting=A,0,0,1,True,PASS
+after,2,drop:s2c:ACK:1:first,input_32k.bin,sender_elapsed_ms,572.09,setting=A,0,0,1,True,PASS
+after,3,drop:s2c:ACK:1:first,input_32k.bin,sender_elapsed_ms,568.21,setting=A,0,0,1,True,PASS
+before,1,corrupt:c2s:DATA:1:first,input_32k.bin,sender_elapsed_ms,594.62,setting=B,0,0,1,True,PASS
+before,2,corrupt:c2s:DATA:1:first,input_32k.bin,sender_elapsed_ms,575.92,setting=B,0,0,1,True,PASS
+before,3,corrupt:c2s:DATA:1:first,input_32k.bin,sender_elapsed_ms,579.77,setting=B,0,0,1,True,PASS
+after,1,corrupt:c2s:DATA:1:first,input_32k.bin,sender_elapsed_ms,573.06,setting=B,0,0,1,True,PASS
+after,2,corrupt:c2s:DATA:1:first,input_32k.bin,sender_elapsed_ms,570.22,setting=B,0,0,1,True,PASS
+after,3,corrupt:c2s:DATA:1:first,input_32k.bin,sender_elapsed_ms,573.64,setting=B,0,0,1,True,PASS

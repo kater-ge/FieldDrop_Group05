@@ -1,0 +1,210 @@
+Sender input validation successful
+File loaded successfully: 32768 bytes
+Session ID generated successfully
+Total DATA packets: 64
+UDP socket created successfully
+ACK timeout configured successfully
+Sending HELLO packet
+Sent packet sequence 0 (attempt 1)
+ACK received for sequence 0
+HELLO handshake successful
+Sending DATA sequence 1: 512 bytes
+Sent packet sequence 1 (attempt 1)
+ACK timeout
+Sent packet sequence 1 (attempt 2)
+ACK received for sequence 1
+Sending DATA sequence 2: 512 bytes
+Sent packet sequence 2 (attempt 1)
+ACK received for sequence 2
+Sending DATA sequence 3: 512 bytes
+Sent packet sequence 3 (attempt 1)
+ACK received for sequence 3
+Sending DATA sequence 4: 512 bytes
+Sent packet sequence 4 (attempt 1)
+ACK received for sequence 4
+Sending DATA sequence 5: 512 bytes
+Sent packet sequence 5 (attempt 1)
+ACK received for sequence 5
+Sending DATA sequence 6: 512 bytes
+Sent packet sequence 6 (attempt 1)
+ACK received for sequence 6
+Sending DATA sequence 7: 512 bytes
+Sent packet sequence 7 (attempt 1)
+ACK received for sequence 7
+Sending DATA sequence 8: 512 bytes
+Sent packet sequence 8 (attempt 1)
+ACK received for sequence 8
+Sending DATA sequence 9: 512 bytes
+Sent packet sequence 9 (attempt 1)
+ACK received for sequence 9
+Sending DATA sequence 10: 512 bytes
+Sent packet sequence 10 (attempt 1)
+ACK received for sequence 10
+Sending DATA sequence 11: 512 bytes
+Sent packet sequence 11 (attempt 1)
+ACK received for sequence 11
+Sending DATA sequence 12: 512 bytes
+Sent packet sequence 12 (attempt 1)
+ACK received for sequence 12
+Sending DATA sequence 13: 512 bytes
+Sent packet sequence 13 (attempt 1)
+ACK received for sequence 13
+Sending DATA sequence 14: 512 bytes
+Sent packet sequence 14 (attempt 1)
+ACK received for sequence 14
+Sending DATA sequence 15: 512 bytes
+Sent packet sequence 15 (attempt 1)
+ACK received for sequence 15
+Sending DATA sequence 16: 512 bytes
+Sent packet sequence 16 (attempt 1)
+ACK received for sequence 16
+Sending DATA sequence 17: 512 bytes
+Sent packet sequence 17 (attempt 1)
+ACK received for sequence 17
+Sending DATA sequence 18: 512 bytes
+Sent packet sequence 18 (attempt 1)
+ACK received for sequence 18
+Sending DATA sequence 19: 512 bytes
+Sent packet sequence 19 (attempt 1)
+ACK received for sequence 19
+Sending DATA sequence 20: 512 bytes
+Sent packet sequence 20 (attempt 1)
+ACK received for sequence 20
+Sending DATA sequence 21: 512 bytes
+Sent packet sequence 21 (attempt 1)
+ACK received for sequence 21
+Sending DATA sequence 22: 512 bytes
+Sent packet sequence 22 (attempt 1)
+ACK received for sequence 22
+Sending DATA sequence 23: 512 bytes
+Sent packet sequence 23 (attempt 1)
+ACK received for sequence 23
+Sending DATA sequence 24: 512 bytes
+Sent packet sequence 24 (attempt 1)
+ACK received for sequence 24
+Sending DATA sequence 25: 512 bytes
+Sent packet sequence 25 (attempt 1)
+ACK received for sequence 25
+Sending DATA sequence 26: 512 bytes
+Sent packet sequence 26 (attempt 1)
+ACK received for sequence 26
+Sending DATA sequence 27: 512 bytes
+Sent packet sequence 27 (attempt 1)
+ACK received for sequence 27
+Sending DATA sequence 28: 512 bytes
+Sent packet sequence 28 (attempt 1)
+ACK received for sequence 28
+Sending DATA sequence 29: 512 bytes
+Sent packet sequence 29 (attempt 1)
+ACK received for sequence 29
+Sending DATA sequence 30: 512 bytes
+Sent packet sequence 30 (attempt 1)
+ACK received for sequence 30
+Sending DATA sequence 31: 512 bytes
+Sent packet sequence 31 (attempt 1)
+ACK received for sequence 31
+Sending DATA sequence 32: 512 bytes
+Sent packet sequence 32 (attempt 1)
+ACK received for sequence 32
+Sending DATA sequence 33: 512 bytes
+Sent packet sequence 33 (attempt 1)
+ACK received for sequence 33
+Sending DATA sequence 34: 512 bytes
+Sent packet sequence 34 (attempt 1)
+ACK received for sequence 34
+Sending DATA sequence 35: 512 bytes
+Sent packet sequence 35 (attempt 1)
+ACK received for sequence 35
+Sending DATA sequence 36: 512 bytes
+Sent packet sequence 36 (attempt 1)
+ACK received for sequence 36
+Sending DATA sequence 37: 512 bytes
+Sent packet sequence 37 (attempt 1)
+ACK received for sequence 37
+Sending DATA sequence 38: 512 bytes
+Sent packet sequence 38 (attempt 1)
+ACK received for sequence 38
+Sending DATA sequence 39: 512 bytes
+Sent packet sequence 39 (attempt 1)
+ACK received for sequence 39
+Sending DATA sequence 40: 512 bytes
+Sent packet sequence 40 (attempt 1)
+ACK received for sequence 40
+Sending DATA sequence 41: 512 bytes
+Sent packet sequence 41 (attempt 1)
+ACK received for sequence 41
+Sending DATA sequence 42: 512 bytes
+Sent packet sequence 42 (attempt 1)
+ACK received for sequence 42
+Sending DATA sequence 43: 512 bytes
+Sent packet sequence 43 (attempt 1)
+ACK received for sequence 43
+Sending DATA sequence 44: 512 bytes
+Sent packet sequence 44 (attempt 1)
+ACK received for sequence 44
+Sending DATA sequence 45: 512 bytes
+Sent packet sequence 45 (attempt 1)
+ACK received for sequence 45
+Sending DATA sequence 46: 512 bytes
+Sent packet sequence 46 (attempt 1)
+ACK received for sequence 46
+Sending DATA sequence 47: 512 bytes
+Sent packet sequence 47 (attempt 1)
+ACK received for sequence 47
+Sending DATA sequence 48: 512 bytes
+Sent packet sequence 48 (attempt 1)
+ACK received for sequence 48
+Sending DATA sequence 49: 512 bytes
+Sent packet sequence 49 (attempt 1)
+ACK received for sequence 49
+Sending DATA sequence 50: 512 bytes
+Sent packet sequence 50 (attempt 1)
+ACK received for sequence 50
+Sending DATA sequence 51: 512 bytes
+Sent packet sequence 51 (attempt 1)
+ACK received for sequence 51
+Sending DATA sequence 52: 512 bytes
+Sent packet sequence 52 (attempt 1)
+ACK received for sequence 52
+Sending DATA sequence 53: 512 bytes
+Sent packet sequence 53 (attempt 1)
+ACK received for sequence 53
+Sending DATA sequence 54: 512 bytes
+Sent packet sequence 54 (attempt 1)
+ACK received for sequence 54
+Sending DATA sequence 55: 512 bytes
+Sent packet sequence 55 (attempt 1)
+ACK received for sequence 55
+Sending DATA sequence 56: 512 bytes
+Sent packet sequence 56 (attempt 1)
+ACK received for sequence 56
+Sending DATA sequence 57: 512 bytes
+Sent packet sequence 57 (attempt 1)
+ACK received for sequence 57
+Sending DATA sequence 58: 512 bytes
+Sent packet sequence 58 (attempt 1)
+ACK received for sequence 58
+Sending DATA sequence 59: 512 bytes
+Sent packet sequence 59 (attempt 1)
+ACK received for sequence 59
+Sending DATA sequence 60: 512 bytes
+Sent packet sequence 60 (attempt 1)
+ACK received for sequence 60
+Sending DATA sequence 61: 512 bytes
+Sent packet sequence 61 (attempt 1)
+ACK received for sequence 61
+Sending DATA sequence 62: 512 bytes
+Sent packet sequence 62 (attempt 1)
+ACK received for sequence 62
+Sending DATA sequence 63: 512 bytes
+Sent packet sequence 63 (attempt 1)
+ACK received for sequence 63
+Sending DATA sequence 64: 512 bytes
+Sent packet sequence 64 (attempt 1)
+ACK received for sequence 64
+All DATA packets acknowledged
+Sending FIN packet
+Sent packet sequence 65 (attempt 1)
+ACK received for sequence 65
+FIN_ACK received successfully
+File transfer completed successfully
