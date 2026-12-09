@@ -49,5 +49,3 @@
 - Passed official cases 11–14 and 16–18 using the reference sender.
 - Verified SHA-256 hashes and saved test evidence.
 - Updated README.md with receiver implementation and test results.
-
-## Shared Group Work
