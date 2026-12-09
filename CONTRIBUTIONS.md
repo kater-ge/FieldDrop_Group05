@@ -21,13 +21,22 @@
 
 ## Parth Patel — Sender Implementation
 
-**Design and implementation**
-- Implemented the UDP sender in `source/sender.cpp`.
-- Developed sender-side packet transmission, acknowledgment processing, and retransmission handling.
+**Design and Implementation**
+- Implemented the UDP sender in `source/sender.cpp`, including command-line input validation, file loading, session ID generation, and HELLO/DATA/FIN transmission.
+- Implemented stop-and-wait reliability with sequence-number tracking, acknowledgment validation, retransmissions, and a maximum of ten transmission attempts.
+- Improved acknowledgment timeout handling by implementing a fixed 500 ms deadline using `std::chrono::steady_clock` and `poll()`.
+- Implemented checks for acknowledgment packet type, session ID, sequence number, source IP address, and UDP port.
 
-**Testing and documentation**
-- [Add verified sender tests, reference-peer testing, and debugging performed.]
-- [Add sender state diagram and final report contributions.]
+**Testing and Verification**
+- Completed eight assigned sender test cases using the instructor-provided course tools.
+- Completed two interoperability tests against the instructor's reference receiver.
+- Verified maximum-size file transfers, packet-loss recovery, corrupted-packet handling, oversized input rejection, and permanent-loss termination.
+- Verified successful file transfers using SHA-256 comparisons and recorded supporting test logs.
+- The updated sender implementation subsequently passed all 18 official course-tool tests.
+
+**Documentation**
+- Prepared the sender implementation explanation, design rationale, and sender state diagrams.
+- Documented sender testing results in `tests/sender-test-results.md` and collected supporting evidence in `evidence/sender-tests/`.
 
 ## Abdullahi Mohamud Abdulle — Receiver Implementation
 
