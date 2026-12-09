@@ -204,11 +204,9 @@ These local results are separate from the official course-tool results.
 
 ### Official Course Tests
 
-The final submission will include the required course-tool test evidence, including fault cases and reference-peer interoperability.
+The final submission includes the required course-tool test evidence, with fault cases and reference-peer interoperability.
 
 Testing evidence is stored under `tests/` and `evidence/`.
-
-Only completed, verified tests will be reported as passing.
 
 #### Receiver Testing
 Tested using the official reference sender in Kathará.
@@ -226,18 +224,9 @@ All 7 tests passed. SHA-256 hashes matched for successful transfers.
 
 ## 6. Kathará Network Testing
 
-The `kathara/` directory contains the provided two-device laboratory topology and supporting scripts.
+The Kathará two-device integration test was completed successfully using pc1 (10.0.0.1) as the sender and pc2 (10.0.0.2) as the receiver. An 8,192-byte binary file was transferred, both programs exited with status 0, and the received file's SHA-256 hash matched the original.
 
-The project must be tested between `pc1` and `pc2` in the course Linux environment.
-
-The final evidence will document:
-
-- Network setup and transfer commands
-- Sender and receiver results
-- SHA-256 verification
-- Any observed errors or limitations
-
-The Kathará demonstration must use the same submitted implementation.
+The commands, network configuration, exit statuses, and hash verification are documented in `evidence/kathara_transfer_results.txt`.
 
 ## 7. Field Trial
 
@@ -245,7 +234,7 @@ The `field-trial/` directory contains the field-trial records.
 
 The field trial evaluates the implementation under controlled network faults, including measurements before and after an implementation change.
 
-Completed results and observations will be included in the final report.
+Completed results and observations are included in the final report, with detailed measurements and logs provided in field-trial/.
 
 ## 8. Project Directories
 
@@ -271,11 +260,9 @@ The submitted archive includes the required source files, Makefile, documentatio
 
 The final ZIP is not larger than 25 MiB.
 
-We have verified that the archive can be extracted, compiled, and used for a successful file transfer on a clean course Linux workstation.
+The project was successfully compiled and tested in Ubuntu WSL2, with an additional two-device file transfer verified using Kathará and Docker.
 
 We preserved an identical copy of the submitted ZIP for the live workstation demonstration.
-
-See `kathara/README.md` and `STATION_READINESS.md` in the development repository for workstation preparation instructions.
 
 ## 10. Known Limitations and Remaining Verification
 
