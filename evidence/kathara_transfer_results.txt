@@ -1,0 +1,39 @@
+FieldDrop Kathará Two-Device Integration Test
+Date: 2026-12-09
+
+Environment:
+  Ubuntu WSL2
+  Docker Engine 29.10.1
+  Kathará 3.8.4
+  Image: fielddrop-course:1.0
+
+Topology:
+  pc1: 10.0.0.1 (sender)
+  pc2: 10.0.0.2 (receiver)
+  Network: A
+
+Receiver command (pc2):
+  ./fielddrop-recv /tmp/fielddrop-output.bin 43000
+
+Sender command (pc1):
+  ./fielddrop-send input.bin 10.0.0.2 43000
+
+Results:
+  Input file size: 8192 bytes
+  DATA packets: 16
+  Sender exit code: 0
+  Receiver exit code: 0
+  Output file size: 8192 bytes
+  HELLO/ACK handshake: successful
+  DATA acknowledgments: 16/16
+  FIN/FIN_ACK handshake: successful
+
+Input SHA-256:
+  dc404a613fedaeb54034514bc6505f56b933caa5250299ba7d094377a51caa46
+
+Output SHA-256:
+  dc404a613fedaeb54034514bc6505f56b933caa5250299ba7d094377a51caa46
+
+Result: PASS
+The file was transferred between two separate Kathará devices.
+The output was verified in pc2's local /tmp directory.
