@@ -4,6 +4,7 @@
 #include <algorithm>
 #include <array>
 #include <charconv>
+#include <chrono>
 #include <cstdint>
 #include <filesystem>
 #include <fstream>
@@ -17,6 +18,7 @@
 #include <arpa/inet.h>
 #include <cerrno>
 #include <netdb.h>
+#include <poll.h>
 #include <sys/socket.h>
 #include <sys/time.h>
 #include <unistd.h>
@@ -67,8 +69,47 @@ bool sendWithAck(
                   << outgoing.sequence
                   << " (attempt " << attempt << ")\n";
 
+        // One fixed deadline per transmission attempt. Ignored packets must
+        // not extend the 500 ms ACK window.
+        const auto deadline = std::chrono::steady_clock::now() +
+            std::chrono::milliseconds(fielddrop::kTimeoutMs);
+
         // Wait for a valid acknowledgment.
         while (true) {
+            const auto now = std::chrono::steady_clock::now();
+            if (now >= deadline) {
+                std::cout << "ACK timeout\n";
+                break;
+            }
+
+            // Round up remaining time so poll() does not expire early.
+            const auto remainingUs =
+                std::chrono::duration_cast<std::chrono::microseconds>(
+                    deadline - now).count();
+            const int remainingMs =
+                static_cast<int>((remainingUs + 999) / 1000);
+
+            pollfd descriptor{};
+            descriptor.fd = sock;
+            descriptor.events = POLLIN;
+
+            const int ready = poll(&descriptor, 1, remainingMs);
+            if (ready == 0) {
+                // Check the monotonic deadline again on the next iteration.
+                continue;
+            }
+            if (ready < 0) {
+                if (errno == EINTR) {
+                    continue;
+                }
+                std::cerr << "Error waiting for ACK\n";
+                return false;
+            }
+            if (!(descriptor.revents & POLLIN)) {
+                std::cerr << "Socket error while waiting for ACK\n";
+                return false;
+            }
+
             std::array<std::uint8_t,
                 fielddrop::kHeaderBytes +
                 fielddrop::kMaxPayloadBytes> buffer{};
@@ -92,8 +133,7 @@ bool sendWithAck(
 
                 if (errno == EAGAIN ||
                     errno == EWOULDBLOCK) {
-                    std::cout << "ACK timeout\n";
-                    break;
+                    continue;
                 }
 
                 std::cerr << "Error receiving ACK\n";
